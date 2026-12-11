@@ -65,16 +65,16 @@ function Index() {
     <>
       <style>{capturedCSS}</style>
       <header className={isMobile ? "header is-open" : "header"} id="header">
-        <ImportedNav />
+        <ImportedNav navOpen={shell.navOpen} onNavToggle={shell.toggleNav} onCartOpen={shell.openCart} />
       </header>
-      <div id="sideCartOverlay" className={"side-cart-overlay"} aria-hidden="true" />
-      <aside id="sideCart" className={"side-cart"} role="dialog" aria-modal="true" aria-label="Carrito de compra">
+      <div id="sideCartOverlay" className={`side-cart-overlay${shell.cartOpen ? " is-open" : ""}`} aria-hidden="true" onClick={shell.closeCart} />
+      <aside id="sideCart" className={`side-cart${shell.cartOpen ? " is-open" : ""}`} role="dialog" aria-modal="true" aria-label="Carrito de compra" aria-hidden={!shell.cartOpen}>
         <div id="sideCartInner" className={"side-cart-inner"}>
           <div className={"side-cart-header"}>
             <p className={"side-cart-title"}>
               Mi carrito
                     </p>
-            <button id="sideCartClose" className={"side-cart-close"} type="button" aria-label="Cerrar carrito">
+            <button id="sideCartClose" className={"side-cart-close"} type="button" aria-label="Cerrar carrito" onClick={shell.closeCart}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="18" y1="6" x2="6" y2="18" />
                 <line x1="6" y1="6" x2="18" y2="18" />
@@ -89,7 +89,7 @@ function Index() {
             </svg>
             <p className={"side-cart-empty-title"}>Tu carrito está vacío</p>
             <p className={"side-cart-empty-sub"}>Añade productos para continuar</p>
-            <a className={"side-cart-continue-btn"} href="/">Seguir comprando</a>
+            <a className={"side-cart-continue-btn"} href="/" onClick={shell.closeCart}>Seguir comprando</a>
           </div>
         </div>
       </aside>
@@ -97,7 +97,7 @@ function Index() {
         <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
         <div className={"gp-promo-band-space"} aria-hidden="true" />
         <div className={"gp2 gp2-home"} id="contenido">
-          <ImportedSectionSuplementosQueSTe />
+          <ImportedSectionSuplementosQueSTe activeWord={heroWord} />
           <div className={"ticker"} aria-hidden="true">
             <div className={"track"}><span>Envío gratis siempre</span><span>Sin agua ni cacito</span><span>Formulado en España</span><span>La dosis, en grande</span><span>Frasco de cristal</span><span>30 días para probarlo</span><span>Envío gratis siempre</span><span>Sin agua ni cacito</span><span>Formulado en España</span><span>La dosis, en grande</span><span>Frasco de cristal</span><span>30 días para probarlo</span></div>
           </div>
@@ -297,7 +297,7 @@ function Index() {
       </div>
       <a aria-label="Escríbenos por WhatsApp (se abre en otra pestaña)" className={"gp-wa is-oculto"} href="https://wa.me/34623212312?text=Hola.%20Tengo%20una%20duda%3A%20" id="gp-wa" rel="noopener" style={{ "--gp-wa-sube": "0px" } as CSSProperties} target="_blank">{"\n    "}<span className={"gp-wa__btn"}><svg viewBox="0 0 24 24" aria-hidden="true" {...({ focusable: "false" } as any)}><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z" /></svg></span>{"\n    "}<span className={"gp-wa__label"} aria-hidden="true"><b>¿Dudas? Escríbenos</b><span>por WhatsApp · L–V, 9–18 h</span></span>{"\n  "}</a>
       <div />
-      <div id="navOverlay" className={"navbar-overlay"} aria-hidden="true" />
+      <div id="navOverlay" className={`navbar-overlay${shell.navOpen ? " open" : ""}`} aria-hidden="true" onClick={shell.closeNav} />
       <ul className={"ui-autocomplete ui-front ui-menu ui-widget ui-widget-content ui-corner-all searchbar-autocomplete"} id="ui-id-1" tabIndex={0} style={{ display: "none" }} />
     </>
   );
