@@ -254,7 +254,7 @@ function Index() {
             <li className="gp-benefit">Más energía</li>
             <li className="gp-benefit">Mente despejada</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Triple Magnesio esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Triple Magnesio esté disponible" onClick={() => notify.openNotify("Triple Magnesio")}>
       Avísame
     </button>
         </article>
@@ -287,7 +287,7 @@ function Index() {
             <li className="gp-benefit">Menos inflamación</li>
             <li className="gp-benefit">Foco mental</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Omega 3 esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Omega 3 esté disponible" onClick={() => notify.openNotify("Omega 3")}>
       Avísame
     </button>
         </article>
@@ -320,7 +320,7 @@ function Index() {
             <li className="gp-benefit">Vitaminas B6 y B12</li>
             <li className="gp-benefit">Enzimas digestivas</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Creatina monohidrato esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Creatina monohidrato esté disponible" onClick={() => notify.openNotify("Creatina monohidrato")}>
       Avísame
     </button>
         </article>
@@ -635,7 +635,7 @@ function Index() {
             <li className="gp-benefit">Más energía</li>
             <li className="gp-benefit">Mente despejada</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Triple Magnesio esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Triple Magnesio esté disponible" onClick={() => notify.openNotify("Triple Magnesio")}>
       Avísame
     </button>
         </article>
@@ -668,7 +668,7 @@ function Index() {
             <li className="gp-benefit">Menos inflamación</li>
             <li className="gp-benefit">Foco mental</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Omega 3 esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Omega 3 esté disponible" onClick={() => notify.openNotify("Omega 3")}>
       Avísame
     </button>
         </article>
@@ -701,7 +701,7 @@ function Index() {
             <li className="gp-benefit">Vitaminas B6 y B12</li>
             <li className="gp-benefit">Enzimas digestivas</li>
           </ul>
-          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Creatina monohidrato esté disponible">
+          <button className="gp-add-cart js-notify-trigger" type="button" aria-label="Avísame cuando Creatina monohidrato esté disponible" onClick={() => notify.openNotify("Creatina monohidrato")}>
       Avísame
     </button>
         </article>
@@ -836,14 +836,14 @@ function Index() {
       </main>
       <div id="footer">
         <ImportedFooter />
-        <div className="notify-modal-backdrop pointer-events-none [overscroll-behavior:contain]" id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden>
+        <div className="notify-modal-backdrop [overscroll-behavior:contain]" id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden={!notify.notifyProduct} onClick={(event) => { if (event.target === event.currentTarget) notify.closeNotify(); }}>
           <div className="notify-modal">
-            <button className="notify-modal-close" type="button" id="notifyClose" aria-label="Cerrar">×</button>
+            <button className="notify-modal-close" type="button" id="notifyClose" aria-label="Cerrar" onClick={notify.closeNotify}>×</button>
             <div className="notify-modal-content" id="notifyModalContent">
               <h3 className="notify-modal-title" id="notifyModalTitle">Te avisamos en cuanto vuelva.</h3>
-              <p className="notify-modal-product" id="notifyProductName" />
+              <p className="notify-modal-product" id="notifyProductName">{notify.notifyProduct}</p>
               <p className="notify-modal-desc">Déjanos tu email y te escribimos una sola vez, el día que vuelva a haber stock. No te suscribe a nada.</p>
-              <form className="notify-modal-form [gap:14px]!" id="notifyForm" method="post" noValidate><input type="hidden" name="id_product" id="notifyIdProduct" defaultValue="" /><input type="hidden" name="id_product_attribute" id="notifyIdProductAttribute" defaultValue="0" /><input type="email" name="customer_email" id="notifyEmail" placeholder="Tu email" autoComplete="email" aria-label="Tu dirección de email" required /><label className="notify-modal-gdpr select-none">{"\n            "}<input type="checkbox" id="notifyGdpr" required />{"\n            "}<span>He leído y acepto la <a href="/politica-privacidad-3" rel="noopener" target="_blank">Política de Privacidad</a>.</span>{"\n          "}</label><button className="notify-modal-submit" type="submit">Avísame por email</button><p className="notify-modal-msg" id="notifyMsg" role="status" aria-live="polite" /></form>
+              <form className="notify-modal-form [gap:14px]!" id="notifyForm" method="post" noValidate><input type="hidden" name="id_product" id="notifyIdProduct" defaultValue="" /><input type="hidden" name="id_product_attribute" id="notifyIdProductAttribute" defaultValue="0" /><input ref={notify.notifyEmailRef} type="email" name="customer_email" id="notifyEmail" placeholder="Tu email" autoComplete="email" aria-label="Tu dirección de email" required /><label className="notify-modal-gdpr select-none">{"\n            "}<input type="checkbox" id="notifyGdpr" required />{"\n            "}<span>He leído y acepto la <a href="/politica-privacidad-3" rel="noopener" target="_blank">Política de Privacidad</a>.</span>{"\n          "}</label><button className="notify-modal-submit" type="submit">Avísame por email</button><p className="notify-modal-msg" id="notifyMsg" role="status" aria-live="polite" /></form>
             </div>
             <div className="notify-modal-success" id="notifyModalSuccess" hidden>
               <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
