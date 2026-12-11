@@ -5,9 +5,19 @@ import { Fragment } from "react";
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/3-productos.css?raw";
+import { useImportedNotify, useImportedShell } from "../lib/imported-shell";
 
 export const Route = createFileRoute("/3-productos")({
-  head: () => ({ meta: [{ title: "Suplementos en gominolas: catálogo completo | Gumpro" }] }),
+  head: () => ({
+    meta: [
+      { title: "Suplementos en gominolas: catálogo completo | Gumpro" },
+      { name: "description", content: "Explora el catálogo Gumpro y filtra las cinco fórmulas en gominola por objetivo, beneficio y composición." },
+      { property: "og:title", content: "Catálogo completo de suplementos en gominolas | Gumpro" },
+      { property: "og:description", content: "Cinco fórmulas en gominola con las dosis y los ingredientes escritos en grande." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   staticData: { importedDocument: { html: { "lang": "es-ES" }, body: { "className": "lang-es country-es currency-eur layout-left-column page-category tax-display-enabled category-id-3 category-productos category-id-parent-2 category-depth-level-2", "id": "category" } } },
   component: Index,
 });
@@ -16,6 +26,8 @@ function Index() {
   const [activeSlide0, setActiveSlide0] = useState(0);
   const importedViewportWidth = useSyncExternalStore(subscribeMobile, () => window.innerWidth, () => 1440);
   const isMobile = importedViewportWidth <= 767;
+  const shell = useImportedShell();
+  const notify = useImportedNotify();
   useImportedLayout();
   const carouselContent0 = (<>
 {activeSlide0 === 0 && <Fragment key={0}>
