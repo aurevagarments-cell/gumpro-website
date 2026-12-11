@@ -10,33 +10,89 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as R3ProductosRouteImport } from './routes/3-productos'
+import { Route as R4CabelloPielYUnasRouteImport } from './routes/4-cabello-piel-y-unas'
+import { Route as R5AntiedadRouteImport } from './routes/5-antiedad'
+import { Route as R6EnergiaRouteImport } from './routes/6-energia'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const R3ProductosRoute = R3ProductosRouteImport.update({
+  id: '/3-productos',
+  path: '/3-productos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R4CabelloPielYUnasRoute = R4CabelloPielYUnasRouteImport.update({
+  id: '/4-cabello-piel-y-unas',
+  path: '/4-cabello-piel-y-unas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R5AntiedadRoute = R5AntiedadRouteImport.update({
+  id: '/5-antiedad',
+  path: '/5-antiedad',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const R6EnergiaRoute = R6EnergiaRouteImport.update({
+  id: '/6-energia',
+  path: '/6-energia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/3-productos': typeof R3ProductosRoute
+  '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
+  '/5-antiedad': typeof R5AntiedadRoute
+  '/6-energia': typeof R6EnergiaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/3-productos': typeof R3ProductosRoute
+  '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
+  '/5-antiedad': typeof R5AntiedadRoute
+  '/6-energia': typeof R6EnergiaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/3-productos': typeof R3ProductosRoute
+  '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
+  '/5-antiedad': typeof R5AntiedadRoute
+  '/6-energia': typeof R6EnergiaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/3-productos'
+    | '/4-cabello-piel-y-unas'
+    | '/5-antiedad'
+    | '/6-energia'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/3-productos'
+    | '/4-cabello-piel-y-unas'
+    | '/5-antiedad'
+    | '/6-energia'
+  id:
+    | '__root__'
+    | '/'
+    | '/3-productos'
+    | '/4-cabello-piel-y-unas'
+    | '/5-antiedad'
+    | '/6-energia'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  R3ProductosRoute: typeof R3ProductosRoute
+  R4CabelloPielYUnasRoute: typeof R4CabelloPielYUnasRoute
+  R5AntiedadRoute: typeof R5AntiedadRoute
+  R6EnergiaRoute: typeof R6EnergiaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +104,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/3-productos': {
+      id: '/3-productos'
+      path: '/3-productos'
+      fullPath: '/3-productos'
+      preLoaderRoute: typeof R3ProductosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/4-cabello-piel-y-unas': {
+      id: '/4-cabello-piel-y-unas'
+      path: '/4-cabello-piel-y-unas'
+      fullPath: '/4-cabello-piel-y-unas'
+      preLoaderRoute: typeof R4CabelloPielYUnasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/5-antiedad': {
+      id: '/5-antiedad'
+      path: '/5-antiedad'
+      fullPath: '/5-antiedad'
+      preLoaderRoute: typeof R5AntiedadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/6-energia': {
+      id: '/6-energia'
+      path: '/6-energia'
+      fullPath: '/6-energia'
+      preLoaderRoute: typeof R6EnergiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  R3ProductosRoute: R3ProductosRoute,
+  R4CabelloPielYUnasRoute: R4CabelloPielYUnasRoute,
+  R5AntiedadRoute: R5AntiedadRoute,
+  R6EnergiaRoute: R6EnergiaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
