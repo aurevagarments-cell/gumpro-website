@@ -220,16 +220,36 @@ function Index() {
           <section className={"cta rv in"} aria-labelledby="h-cierre"><img className={"bear c1"} src="/site-assets/858284d1cfe99e84.webp" width="340" height="400" loading="lazy" alt="" /><img className={"bear c2"} src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" alt="" /><img className={"bear c3"} src="/site-assets/de5e28e022fa3b39.webp" width="340" height="400" loading="lazy" alt="" /><h2 id="h-cierre">Cuidarse no debería saber a medicina.</h2><p>Dos ositos al día, con sabor a fruta.</p><a className={"btn white"} href="#formulas">Elige tu fórmula</a><p className={"fine"}>30 días para probarlo. Si no te convence, te devolvemos el dinero.</p></section>
         </div>
       </main>
+      {creatorVideo && (
+        <dialog
+          ref={creatorDialogRef}
+          className="gp2-vmodal"
+          aria-label="Vídeo"
+          onCancel={(event) => {
+            event.preventDefault();
+            setCreatorVideo(null);
+          }}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setCreatorVideo(null);
+          }}
+        >
+          <div className="gp2-vmodal__box">
+            <video className="gp2-vmodal__v" controls playsInline preload="auto" poster={creatorVideo.poster} src={creatorVideo.src} />
+            <button type="button" className="gp2-vmodal__x" aria-label="Cerrar el vídeo" onClick={() => setCreatorVideo(null)}>×</button>
+            <p className="gp2-vmodal__who">{creatorVideo.label}</p>
+          </div>
+        </dialog>
+      )}
       <div id="footer">
         <ImportedFooter />
-        <div className={"notify-modal-backdrop"} id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden>
+        <div className={"notify-modal-backdrop"} id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden={!notifyProduct} onClick={(event) => { if (event.target === event.currentTarget) setNotifyProduct(null); }}>
           <div className={"notify-modal"}>
-            <button type="button" className={"notify-modal-close"} id="notifyClose" aria-label="Cerrar">×</button>
+            <button type="button" className={"notify-modal-close"} id="notifyClose" aria-label="Cerrar" onClick={() => setNotifyProduct(null)}>×</button>
             <div className={"notify-modal-content"} id="notifyModalContent">
               <h3 className={"notify-modal-title"} id="notifyModalTitle">Te avisamos en cuanto vuelva.</h3>
-              <p className={"notify-modal-product"} id="notifyProductName" />
+              <p className={"notify-modal-product"} id="notifyProductName">{notifyProduct}</p>
               <p className={"notify-modal-desc"}>Déjanos tu email y te escribimos una sola vez, el día que vuelva a haber stock. No te suscribe a nada.</p>
-              <form className={"notify-modal-form"} id="notifyForm" method="post" noValidate><input type="hidden" name="id_product" id="notifyIdProduct" defaultValue="" /><input type="hidden" name="id_product_attribute" id="notifyIdProductAttribute" defaultValue="0" /><input type="email" name="customer_email" id="notifyEmail" placeholder="Tu email" autoComplete="email" aria-label="Tu dirección de email" required /><label className={"notify-modal-gdpr"}>{"\n            "}<input type="checkbox" id="notifyGdpr" required />{"\n            "}<span>He leído y acepto la <a href="/politica-privacidad-3" rel="noopener" target="_blank">Política de Privacidad</a>.</span>{"\n          "}</label><button type="submit" className={"notify-modal-submit"}>Avísame por email</button><p className={"notify-modal-msg"} id="notifyMsg" role="status" aria-live="polite" /></form>
+              <form className={"notify-modal-form"} id="notifyForm" method="post" noValidate><input type="hidden" name="id_product" id="notifyIdProduct" defaultValue="" /><input type="hidden" name="id_product_attribute" id="notifyIdProductAttribute" defaultValue="0" /><input ref={notifyEmailRef} type="email" name="customer_email" id="notifyEmail" placeholder="Tu email" autoComplete="email" aria-label="Tu dirección de email" required /><label className={"notify-modal-gdpr"}>{"\n            "}<input type="checkbox" id="notifyGdpr" required />{"\n            "}<span>He leído y acepto la <a href="/politica-privacidad-3" rel="noopener" target="_blank">Política de Privacidad</a>.</span>{"\n          "}</label><button type="submit" className={"notify-modal-submit"}>Avísame por email</button><p className={"notify-modal-msg"} id="notifyMsg" role="status" aria-live="polite" /></form>
             </div>
             <div className={"notify-modal-success"} id="notifyModalSuccess" hidden>
               <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
