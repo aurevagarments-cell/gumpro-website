@@ -1007,16 +1007,16 @@ function Index() {
     <>
       <style>{capturedCSS}</style>
       <header className={importedViewportWidth <= 767 ? "header is-open" : "header"} id="header">
-        <ImportedNav />
+        <ImportedNav navOpen={shell.navOpen} onNavToggle={shell.toggleNav} onCartOpen={shell.openCart} />
       </header>
-      <div className="side-cart-overlay" id="sideCartOverlay" aria-hidden="true" />
-      <aside className="side-cart" id="sideCart" role="dialog" aria-modal="true" aria-label="Carrito de compra">
+      <div className={`side-cart-overlay${shell.cartOpen ? " is-open" : ""}`} id="sideCartOverlay" aria-hidden="true" onClick={shell.closeCart} />
+      <aside className={`side-cart${shell.cartOpen ? " is-open" : ""}`} id="sideCart" role="dialog" aria-modal="true" aria-label="Carrito de compra" aria-hidden={!shell.cartOpen}>
         <div className="side-cart-inner" id="sideCartInner">
           <div className="side-cart-header">
             <p className="side-cart-title gap-[8px]">
               Mi carrito
                     </p>
-            <button className="side-cart-close" id="sideCartClose" type="button" aria-label="Cerrar carrito">
+            <button className="side-cart-close" id="sideCartClose" type="button" aria-label="Cerrar carrito" onClick={shell.closeCart}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="18" y1="6" x2="6" y2="18" />
                 <line x1="6" y1="6" x2="18" y2="18" />
@@ -1031,7 +1031,7 @@ function Index() {
             </svg>
             <p className="side-cart-empty-title">Tu carrito está vacío</p>
             <p className="side-cart-empty-sub">Añade productos para continuar</p>
-            <a className="side-cart-continue-btn" href="/">Seguir comprando</a>
+            <a className="side-cart-continue-btn" href="/" onClick={shell.closeCart}>Seguir comprando</a>
           </div>
         </div>
       </aside>
@@ -1121,20 +1121,20 @@ function Index() {
       </div>
       <a className="gp-wa is-oculto pointer-events-none" style={{ "--gp-wa-sube": "0px" } as CSSProperties} aria-label="Escríbenos por WhatsApp (se abre en otra pestaña)" href="https://wa.me/34623212312?text=Hola.%20Tengo%20una%20duda%3A%20" id="gp-wa" rel="noopener" target="_blank">{"\n    "}<span className="gp-wa__btn"><svg viewBox="0 0 24 24" aria-hidden="true" {...({ focusable: "false" } as any)}><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z" /></svg></span>{"\n    "}<span className="gp-wa__label [@media(hover:hover)_and_(min-width:900px)]:pointer-events-none [@media(hover:hover)_and_(min-width:900px)]:whitespace-nowrap" aria-hidden="true"><b>¿Dudas? Escríbenos</b><span>por WhatsApp · L–V, 9–18 h</span></span>{"\n  "}</a>
       <div />
-      <div className="navbar-overlay [@media(max-width:991px)]:pointer-events-none!" id="navOverlay" aria-hidden="true" />
+      <div className={`navbar-overlay [@media(max-width:991px)]:pointer-events-none!${shell.navOpen ? " open" : ""}`} id="navOverlay" aria-hidden="true" onClick={shell.closeNav} />
       <ul className="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content ui-corner-all searchbar-autocomplete" style={{ display: "none" }} id="ui-id-1" tabIndex={0} />
 
     </>
   );
 }
 
-function ImportedNav() {
+function ImportedNav({ navOpen, onNavToggle, onCartOpen }: { navOpen: boolean; onNavToggle: () => void; onCartOpen: () => void }) {
   return (
     <nav className="navbar" id="navbar" data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"scrolled\"],\"removed\":[],\"threshold\":648},\"mobile\":{\"added\":[\"scrolled\"],\"removed\":[],\"threshold\":633}}"}>
       <a className="navbar-logo" href="/">
         <img src="/site-assets/99b6f324971da01f-256eb0f5112da5c4e6a434e67a1b4142.png" alt="GUMPRO NUTRITION SL" width="140" height="30" decoding="async" />
       </a>
-      <div className="navbar-menu" id="navLinks">
+      <div className={`navbar-menu${navOpen ? " open" : ""}`} id="navLinks">
         <ul className="navbar-links" id="navLinksUl">
           <li className="link">
             <a href="/">
@@ -1197,8 +1197,8 @@ function ImportedNav() {
           <form method="get"><input type="hidden" name="controller" defaultValue="search" /><i className="material-icons" aria-hidden="true">search</i><span className="ui-helper-hidden-accessible" role="status" aria-live="polite" /><input className="ui-autocomplete-input" type="text" name="s" defaultValue="" placeholder="Búsqueda en catálogo" aria-label="Buscar" autoComplete="off" /><i className="material-icons clear" aria-hidden="true" data-site-import-responsive="504">clear</i></form>
         </div>
       </div>
-      <div className="navbar-actions"><a className="navbar-account" aria-label="Iniciar sesión" href="/iniciar-sesion?back=https://gumpro.es/3-productos" rel="nofollow" title="Iniciar sesión">{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<circle cx="12" cy="7" r="4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n"}</a><button className="navbar-cart" id="cartToggle" type="button" aria-label="Abrir carrito (0 productos)">{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />{"\n    "}<path d="M16 10a4 4 0 0 1-8 0" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n  "}</button></div>
-      <button className="navbar-toggle" id="navToggle" aria-label="Menú">
+      <div className="navbar-actions"><a className="navbar-account" aria-label="Iniciar sesión" href="/iniciar-sesion?back=https://gumpro.es/3-productos" rel="nofollow" title="Iniciar sesión">{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<circle cx="12" cy="7" r="4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n"}</a><button className="navbar-cart" id="cartToggle" type="button" aria-label="Abrir carrito (0 productos)" onClick={onCartOpen}>{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />{"\n    "}<path d="M16 10a4 4 0 0 1-8 0" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n  "}</button></div>
+      <button className={`navbar-toggle${navOpen ? " active" : ""}`} id="navToggle" type="button" aria-label="Menú" aria-expanded={navOpen} aria-controls="navLinks" onClick={onNavToggle}>
         <span />
         <span />
         <span />
