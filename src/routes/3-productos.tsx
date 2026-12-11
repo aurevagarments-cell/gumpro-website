@@ -72,11 +72,11 @@ function Index() {
 </nav>
 <p className="gp2-sr" aria-live="polite" aria-atomic="true" id="gp2cat-anuncio" />
 <div className="gp2cat__cuerpo">
-  <aside className="gp-filters" id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
+  <aside className={`gp-filters${shell.filtersOpen ? " gp-drawer-open" : ""}`} id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
     <div className="gp-drawer-grabber" aria-hidden="true" />
     <div className="gp-drawer-head">
       <h2 id="gp2cat-filtros-t">Filtros</h2>
-      <button className="gp-drawer-close" type="button" aria-label="Cerrar los filtros">
+      <button className="gp-drawer-close" type="button" aria-label="Cerrar los filtros" onClick={shell.closeFilters}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
           <path d="M6 6l12 12M18 6 6 18" />
         </svg>
@@ -265,21 +265,14 @@ function Index() {
     <div id="js-product-list-header" />
     <div className="gp2cat__barra" id="js-product-list-top">
       <div className="gp2cat__acciones">
-        <button className="gp2cat__btn" type="button" aria-controls="gp2cat-filtros" aria-expanded="false" aria-label="Filtros">{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className="gp2cat__n" hidden>0</span>{"\n      "}</button>
+        <button className="gp2cat__btn" type="button" aria-controls="gp2cat-filtros" aria-expanded={shell.filtersOpen} aria-label="Filtros" onClick={shell.openFilters}>{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className="gp2cat__n" hidden>0</span>{"\n      "}</button>
         <div className="gp2cat__orden">
           <label className="gp2cat__orden-txt" htmlFor="gp2cat-orden" id="bb-customSelect-BvPdJ-label">Ordenar</label>
           <div className="bb-custom-select-container bb-customSelect">
-            <span className="bb-custom-select-opener" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-BvPdJ-panel" aria-activedescendant="bb-customSelect-BvPdJ-selectedOption" aria-labelledby="bb-customSelect-BvPdJ-label" tabIndex={0}>
-              <span>Relevancia</span>
-            </span>
-            <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" tabIndex={-1} defaultValue="https://gumpro.es/3-productos?order=product.position.asc">
+            <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" defaultValue="https://gumpro.es/3-productos?order=product.position.asc" onChange={(event) => { const target = new URL(event.target.value, window.location.origin); window.location.assign(`${target.pathname}${target.search}`); }}>
               <option value="https://gumpro.es/3-productos?order=product.position.asc" selected>Relevancia</option>
               <option value="https://gumpro.es/3-productos?order=product.sales.desc">Más vendidos</option>
             </select>
-            <div className="bb-custom-select-panel" id="bb-customSelect-BvPdJ-panel" role="listbox">
-              <div className="bb-custom-select-option bb-is-selected bb-has-focus" role="option" id="bb-customSelect-BvPdJ-selectedOption">Relevancia</div>
-              <div className="bb-custom-select-option" role="option">Más vendidos</div>
-            </div>
           </div>
           <svg className="gp2cat__orden-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
@@ -558,11 +551,11 @@ function Index() {
 </nav>
 <p className="gp2-sr" aria-live="polite" aria-atomic="true" id="gp2cat-anuncio" />
 <div className="gp2cat__cuerpo" data-site-import-carousel-root="1">
-  <aside className="gp-filters" id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
+  <aside className={`gp-filters${shell.filtersOpen ? " gp-drawer-open" : ""}`} id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
     <div className="gp-drawer-grabber" aria-hidden="true" />
     <div className="gp-drawer-head">
       <h2 id="gp2cat-filtros-t">Filtros</h2>
-      <button className="gp-drawer-close" type="button" aria-label="Cerrar los filtros">
+      <button className="gp-drawer-close" type="button" aria-label="Cerrar los filtros" onClick={shell.closeFilters}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
           <path d="M6 6l12 12M18 6 6 18" />
         </svg>
@@ -751,21 +744,14 @@ function Index() {
     <div id="js-product-list-header" />
     <div className="gp2cat__barra" id="js-product-list-top">
       <div className="gp2cat__acciones">
-        <button className="gp2cat__btn" type="button" aria-controls="gp2cat-filtros" aria-expanded="false" aria-label="Filtros">{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className="gp2cat__n" hidden>0</span>{"\n      "}</button>
+        <button className="gp2cat__btn" type="button" aria-controls="gp2cat-filtros" aria-expanded={shell.filtersOpen} aria-label="Filtros" onClick={shell.openFilters}>{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className="gp2cat__n" hidden>0</span>{"\n      "}</button>
         <div className="gp2cat__orden">
           <label className="gp2cat__orden-txt" htmlFor="gp2cat-orden" id="bb-customSelect-BvPdJ-label">Ordenar</label>
           <div className="bb-custom-select-container bb-customSelect">
-            <span className="bb-custom-select-opener" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-BvPdJ-panel" aria-activedescendant="bb-customSelect-BvPdJ-selectedOption" aria-labelledby="bb-customSelect-BvPdJ-label" tabIndex={0}>
-              <span>Relevancia</span>
-            </span>
-            <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" tabIndex={-1} defaultValue="https://gumpro.es/3-productos?order=product.position.asc">
+            <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" defaultValue="https://gumpro.es/3-productos?order=product.position.asc" onChange={(event) => { const target = new URL(event.target.value, window.location.origin); window.location.assign(`${target.pathname}${target.search}`); }}>
               <option value="https://gumpro.es/3-productos?order=product.position.asc" selected>Relevancia</option>
               <option value="https://gumpro.es/3-productos?order=product.sales.desc">Más vendidos</option>
             </select>
-            <div className="bb-custom-select-panel" id="bb-customSelect-BvPdJ-panel" role="listbox">
-              <div className="bb-custom-select-option bb-is-selected bb-has-focus" role="option" id="bb-customSelect-BvPdJ-selectedOption">Relevancia</div>
-              <div className="bb-custom-select-option" role="option">Más vendidos</div>
-            </div>
           </div>
           <svg className="gp2cat__orden-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
@@ -1121,7 +1107,7 @@ function Index() {
       </div>
       <a className="gp-wa is-oculto pointer-events-none" style={{ "--gp-wa-sube": "0px" } as CSSProperties} aria-label="Escríbenos por WhatsApp (se abre en otra pestaña)" href="https://wa.me/34623212312?text=Hola.%20Tengo%20una%20duda%3A%20" id="gp-wa" rel="noopener" target="_blank">{"\n    "}<span className="gp-wa__btn"><svg viewBox="0 0 24 24" aria-hidden="true" {...({ focusable: "false" } as any)}><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z" /></svg></span>{"\n    "}<span className="gp-wa__label [@media(hover:hover)_and_(min-width:900px)]:pointer-events-none [@media(hover:hover)_and_(min-width:900px)]:whitespace-nowrap" aria-hidden="true"><b>¿Dudas? Escríbenos</b><span>por WhatsApp · L–V, 9–18 h</span></span>{"\n  "}</a>
       <div />
-      <div className={`navbar-overlay [@media(max-width:991px)]:pointer-events-none!${shell.navOpen ? " open" : ""}`} id="navOverlay" aria-hidden="true" onClick={shell.closeNav} />
+      <div className={`navbar-overlay${shell.navOpen ? " open" : ""}`} id="navOverlay" aria-hidden="true" onClick={shell.closeNav} />
       <ul className="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content ui-corner-all searchbar-autocomplete" style={{ display: "none" }} id="ui-id-1" tabIndex={0} />
 
     </>
