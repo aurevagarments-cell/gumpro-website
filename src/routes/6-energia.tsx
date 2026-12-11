@@ -210,17 +210,10 @@ function Index() {
         <div className="gp2cat__orden">
           <label className="gp2cat__orden-txt" htmlFor="gp2cat-orden" id="bb-customSelect-CDSro-label">Ordenar</label>
           <div className="bb-custom-select-container bb-customSelect">
-            <span className="bb-custom-select-opener" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-CDSro-panel" aria-activedescendant="bb-customSelect-CDSro-selectedOption" aria-labelledby="bb-customSelect-CDSro-label" tabIndex={0}>
-              <span>Relevancia</span>
-            </span>
             <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" defaultValue="https://gumpro.es/6-energia?order=product.position.asc" onChange={(event) => { const target = new URL(event.target.value, window.location.origin); window.location.assign(`${target.pathname}${target.search}`); }}>
               <option value="https://gumpro.es/6-energia?order=product.position.asc" selected>Relevancia</option>
               <option value="https://gumpro.es/6-energia?order=product.sales.desc">Más vendidos</option>
             </select>
-            <div className="bb-custom-select-panel" id="bb-customSelect-CDSro-panel" role="listbox">
-              <div className="bb-custom-select-option bb-is-selected bb-has-focus" role="option" id="bb-customSelect-CDSro-selectedOption">Relevancia</div>
-              <div className="bb-custom-select-option" role="option">Más vendidos</div>
-            </div>
           </div>
           <svg className="gp2cat__orden-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
@@ -598,17 +591,10 @@ function Index() {
         <div className="gp2cat__orden">
           <label className="gp2cat__orden-txt" htmlFor="gp2cat-orden" id="bb-customSelect-CDSro-label">Ordenar</label>
           <div className="bb-custom-select-container bb-customSelect">
-            <span className="bb-custom-select-opener" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-CDSro-panel" aria-activedescendant="bb-customSelect-CDSro-selectedOption" aria-labelledby="bb-customSelect-CDSro-label" tabIndex={0}>
-              <span>Relevancia</span>
-            </span>
             <select className="js-gp-sort-select js-gp2-orden" id="gp2cat-orden" defaultValue="https://gumpro.es/6-energia?order=product.position.asc" onChange={(event) => { const target = new URL(event.target.value, window.location.origin); window.location.assign(`${target.pathname}${target.search}`); }}>
               <option value="https://gumpro.es/6-energia?order=product.position.asc" selected>Relevancia</option>
               <option value="https://gumpro.es/6-energia?order=product.sales.desc">Más vendidos</option>
             </select>
-            <div className="bb-custom-select-panel" id="bb-customSelect-CDSro-panel" role="listbox">
-              <div className="bb-custom-select-option bb-is-selected bb-has-focus" role="option" id="bb-customSelect-CDSro-selectedOption">Relevancia</div>
-              <div className="bb-custom-select-option" role="option">Más vendidos</div>
-            </div>
           </div>
           <svg className="gp2cat__orden-flecha" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
