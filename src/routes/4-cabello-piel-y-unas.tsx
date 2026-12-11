@@ -248,7 +248,7 @@ function Index() {
           </div>
         </div>
       </div>
-      <div id="gumpro-cmp" className={"gumpro-cmp"} data-state="banner" aria-hidden="false" role="dialog" aria-labelledby="gumpro-cmp-title">
+      <div id="gumpro-cmp" className={"gumpro-cmp"} data-state={shell.cookieState} aria-hidden={shell.cookieState === "hidden"} role="dialog" aria-labelledby="gumpro-cmp-title">
         <div className={"gumpro-cmp__banner"} role="region" aria-label="Aviso de cookies">
           <div className={"gumpro-cmp__inner"}>
             <div className={"gumpro-cmp__text"}>
@@ -257,15 +257,15 @@ function Index() {
                 Usamos cookies propias y de terceros para mejorar tu experiencia, analizar tráfico y mostrar publicidad relevante. Puedes aceptar todas, rechazarlas o personalizar tu elección. Más info en nuestra <a className={"gumpro-cmp__link"} href="/politica-cookies-4">Política de cookies</a> y <a className={"gumpro-cmp__link"} href="/politica-privacidad-3">Política de privacidad</a>.
               </p>
             </div>
-            <div className={"gumpro-cmp__actions"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"}>Preferencias</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--secondary"}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"}>Aceptar todo</button></div>
+            <div className={"gumpro-cmp__actions"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"} onClick={shell.openCookiePreferences}>Preferencias</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--secondary"} onClick={() => shell.saveCookieChoice("none")}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"} onClick={() => shell.saveCookieChoice("all")}>Aceptar todo</button></div>
           </div>
         </div>
         <div className={"gumpro-cmp__modal"} role="dialog" aria-labelledby="gumpro-cmp-modal-title" aria-modal="true">
-          <div className={"gumpro-cmp__modal-backdrop"} aria-hidden="true" />
+          <div className={"gumpro-cmp__modal-backdrop"} aria-hidden="true" onClick={shell.closeCookieModal} />
           <div className={"gumpro-cmp__modal-dialog"}>
             <header className={"gumpro-cmp__modal-header"}>
               <h2 id="gumpro-cmp-modal-title" className={"gumpro-cmp__modal-title"}>Preferencias de cookies</h2>
-              <button type="button" className={"gumpro-cmp__modal-close"} aria-label="Cerrar">×</button>
+              <button type="button" className={"gumpro-cmp__modal-close"} aria-label="Cerrar" onClick={shell.closeCookieModal}>×</button>
             </header>
             <div className={"gumpro-cmp__modal-body"}>
               <p className={"gumpro-cmp__modal-intro"}>Elige qué tipos de cookies quieres activar. Tu decisión queda guardada 12 meses y puedes cambiarla cuando quieras desde el pie de página.</p>
@@ -284,7 +284,7 @@ function Index() {
                     <h3 className={"gumpro-cmp__category-name"}>Analítica</h3>
                     <p className={"gumpro-cmp__category-desc"}>Nos ayudan a entender cómo se usa la web y a mejorarla (páginas vistas, navegación, errores, tiempo en sitio).</p>
                   </div>
-                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
+                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" checked={shell.analyticsCookies} onChange={(event) => shell.setAnalyticsCookies(event.target.checked)} aria-label="Activar cookies de analítica" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
                 </div>
               </div>
               <div className={"gumpro-cmp__category"}>
@@ -293,11 +293,11 @@ function Index() {
                     <h3 className={"gumpro-cmp__category-name"}>Marketing y publicidad</h3>
                     <p className={"gumpro-cmp__category-desc"}>Permiten medir campañas publicitarias y mostrarte anuncios relevantes en otras webs (Google, Meta, TikTok).</p>
                   </div>
-                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
+                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" checked={shell.marketingCookies} onChange={(event) => shell.setMarketingCookies(event.target.checked)} aria-label="Activar cookies de marketing y publicidad" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
                 </div>
               </div>
             </div>
-            <footer className={"gumpro-cmp__modal-footer"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"}>Guardar preferencias</button></footer>
+            <footer className={"gumpro-cmp__modal-footer"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"} onClick={() => shell.saveCookieChoice("none")}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"} onClick={() => shell.saveCookieChoice("custom")}>Guardar preferencias</button></footer>
           </div>
         </div>
       </div>
