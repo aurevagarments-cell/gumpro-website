@@ -102,7 +102,7 @@ function Index() {
             <div className={"track"}><span>Envío gratis siempre</span><span>Sin agua ni cacito</span><span>Formulado en España</span><span>La dosis, en grande</span><span>Frasco de cristal</span><span>30 días para probarlo</span><span>Envío gratis siempre</span><span>Sin agua ni cacito</span><span>Formulado en España</span><span>La dosis, en grande</span><span>Frasco de cristal</span><span>30 días para probarlo</span></div>
           </div>
           <ImportedSectionQuNecesitasCuidar />
-          <ImportedSectionEligeTuFrasco />
+          <ImportedSectionEligeTuFrasco onNotify={setNotifyProduct} />
           <section className={"sec dark manifest"} id="formato" aria-labelledby="h-formato">
             <div className={"head rv in"}>
               <div>
@@ -176,7 +176,7 @@ function Index() {
           <ImportedSectionCincoFRmulassinLetra />
           <ImportedSectionUnPasoenLugarDe />
           <ImportedSectionGominolasVsPastillas />
-          <ImportedSectionGumproenLaVidaReal />
+          <ImportedSectionGumproenLaVidaReal onCreator={setCreatorVideo} />
           <ImportedSectionLoQueCuentanquienesLo />
           <section className={"sec"} aria-labelledby="h-detras">
             <div className={"head rv in"}>
@@ -522,7 +522,7 @@ function ImportedSectionQuNecesitasCuidar() {
   );
 }
 
-function ImportedSectionEligeTuFrasco() {
+function ImportedSectionEligeTuFrasco({ onNotify }: { onNotify: (product: string) => void }) {
   return (
     <section className={"sec"} id="formulas" aria-labelledby="h-formulas">
       <div className={"head rv in"}>
@@ -569,7 +569,7 @@ function ImportedSectionEligeTuFrasco() {
               <li className={"gp-benefit"}>Mente despejada</li>
             </ul>
             <div className={"card-foot"}>
-              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Triple Magnesio esté disponible" onClick={() => setNotifyProduct("Triple Magnesio")}>Avísame</button>
+              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Triple Magnesio esté disponible" onClick={() => onNotify("Triple Magnesio")}>Avísame</button>
             </div>
           </div>
         </li>
@@ -588,7 +588,7 @@ function ImportedSectionEligeTuFrasco() {
               <li className={"gp-benefit"}>Foco mental</li>
             </ul>
             <div className={"card-foot"}>
-              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Omega 3 esté disponible" onClick={() => setNotifyProduct("Omega 3")}>Avísame</button>
+              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Omega 3 esté disponible" onClick={() => onNotify("Omega 3")}>Avísame</button>
             </div>
           </div>
         </li>
@@ -607,7 +607,7 @@ function ImportedSectionEligeTuFrasco() {
               <li className={"gp-benefit"}>Enzimas digestivas</li>
             </ul>
             <div className={"card-foot"}>
-              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Creatina esté disponible" onClick={() => setNotifyProduct("Creatina")}>Avísame</button>
+              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando Creatina esté disponible" onClick={() => onNotify("Creatina")}>Avísame</button>
             </div>
           </div>
         </li>
@@ -626,7 +626,7 @@ function ImportedSectionEligeTuFrasco() {
               <li className={"gp-benefit"}>Mácula cuidada</li>
             </ul>
             <div className={"card-foot"}>
-              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando G-Vision esté disponible" onClick={() => setNotifyProduct("G-Vision")}>Avísame</button>
+              <button type="button" className={"btn line sm js-notify-trigger"} aria-label="Avísame cuando G-Vision esté disponible" onClick={() => onNotify("G-Vision")}>Avísame</button>
             </div>
           </div>
         </li>
@@ -926,7 +926,7 @@ function ImportedSectionGominolasVsPastillas() {
   );
 }
 
-function ImportedSectionGumproenLaVidaReal() {
+function ImportedSectionGumproenLaVidaReal({ onCreator }: { onCreator: (video: { src: string; poster: string; label: string }) => void }) {
   return (
     <section className={"sec creators"} aria-labelledby="h-real">
       <div className={"head rv in"}>
@@ -936,7 +936,7 @@ function ImportedSectionGumproenLaVidaReal() {
         </div>
         <p>Así llega y así se toma. Vídeos de gente que lo ha probado y fotos que los compradores han subido a Amazon con su opinión.</p>
       </div>
-      <div className={"creator-grid"}><button type="button" className={"creator rv in"} aria-label="Ver el vídeo de Alex abriendo la caja" onClick={() => setCreatorVideo({ src: "/site-assets/creador-1.mp4", poster: "/site-assets/4d2a20b3442a2301.webp", label: "Alex · Así llega" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/4d2a20b3442a2301.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-1-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/8dcee75cfd2090f4.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Alex · Así llega</span></button><button type="button" className={"creator rv in"} style={{ "--i": "1" } as CSSProperties} aria-label="Ver el vídeo de Vane sobre el sabor" onClick={() => setCreatorVideo({ src: "/site-assets/creador-2.mp4", poster: "/site-assets/624e06954bf1b176.webp", label: "Vane · El sabor" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/624e06954bf1b176.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-2-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/b8c5241be2470619.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Vane · El sabor</span></button><button type="button" className={"creator rv in"} style={{ "--i": "2" } as CSSProperties} aria-label="Ver el vídeo de Vane: dos al día" onClick={() => setCreatorVideo({ src: "/site-assets/creador-3.mp4", poster: "/site-assets/2bcfa8f5c5094fe6.webp", label: "Vane · Dos al día" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/2bcfa8f5c5094fe6.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-3-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/50c2ac3cbdc567ff.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Vane · Dos al día</span></button></div>
+      <div className={"creator-grid"}><button type="button" className={"creator rv in"} aria-label="Ver el vídeo de Alex abriendo la caja" onClick={() => onCreator({ src: "/site-assets/creador-1.mp4", poster: "/site-assets/4d2a20b3442a2301.webp", label: "Alex · Así llega" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/4d2a20b3442a2301.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-1-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/8dcee75cfd2090f4.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Alex · Así llega</span></button><button type="button" className={"creator rv in"} style={{ "--i": "1" } as CSSProperties} aria-label="Ver el vídeo de Vane sobre el sabor" onClick={() => onCreator({ src: "/site-assets/creador-2.mp4", poster: "/site-assets/624e06954bf1b176.webp", label: "Vane · El sabor" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/624e06954bf1b176.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-2-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/b8c5241be2470619.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Vane · El sabor</span></button><button type="button" className={"creator rv in"} style={{ "--i": "2" } as CSSProperties} aria-label="Ver el vídeo de Vane: dos al día" onClick={() => onCreator({ src: "/site-assets/creador-3.mp4", poster: "/site-assets/2bcfa8f5c5094fe6.webp", label: "Vane · Dos al día" })}><video className={"cprev"} muted loop playsInline preload="auto" poster="/site-assets/2bcfa8f5c5094fe6.webp" width="540" height="960" aria-hidden="true" tabIndex={-1}><source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/creador-3-avance.mp4?v=20261210vid" type="video/mp4" src="/site-assets/50c2ac3cbdc567ff.mp4" /></video><span className={"play"} aria-hidden="true" /><span className={"cwho"}>Vane · Dos al día</span></button></div>
       <div className={"ugc"}>
         <div className={"ugc-top rv in"}>
           <p className={"ugc-k"}>Fotos de compradores en Amazon</p>
