@@ -1,11 +1,21 @@
 import type { CSSProperties } from "react";
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useSyncExternalStore } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
+import { useImportedShell } from "../lib/imported-shell";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Gumpro — Suplementos en gominolas con eficacia probada" }] }),
+  head: () => ({
+    meta: [
+      { title: "Gumpro — Suplementos en gominolas con eficacia probada" },
+      { name: "description", content: "Descubre las fórmulas Gumpro en gominolas: colágeno, magnesio, creatina, omega 3 y luteína, formuladas en España." },
+      { property: "og:title", content: "Gumpro — Suplementos en gominolas con eficacia probada" },
+      { property: "og:description", content: "Suplementos en gominolas con la dosis escrita en grande, sin agua ni cacito." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   staticData: { importedDocument: { html: { "className": "js", "lang": "es-ES" }, body: { "className": "lang-es country-es currency-eur layout-full-width page-index tax-display-enabled", "data-site-import-responsive-incomplete": "class-range-budget", "id": "index" } } },
   component: Index,
 });
@@ -13,7 +23,44 @@ export const Route = createFileRoute("/")({
 function Index() {
   const importedViewportWidth = useSyncExternalStore(subscribeMobile, () => window.innerWidth, () => 1440);
   const isMobile = importedViewportWidth <= 767;
+  const shell = useImportedShell();
+  const [heroWord, setHeroWord] = useState(2);
+  const [notifyProduct, setNotifyProduct] = useState<string | null>(null);
+  const [creatorVideo, setCreatorVideo] = useState<{ src: string; poster: string; label: string } | null>(null);
+  const creatorDialogRef = useRef<HTMLDialogElement>(null);
+  const notifyEmailRef = useRef<HTMLInputElement>(null);
   useImportedLayout();
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setInterval(() => setHeroWord((word) => (word + 1) % 6), 3200);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    if (notifyProduct) notifyEmailRef.current?.focus();
+  }, [notifyProduct]);
+
+  useEffect(() => {
+    const dialog = creatorDialogRef.current;
+    if (!creatorVideo || !dialog) return;
+    if (!dialog.open) dialog.showModal();
+    const video = dialog.querySelector("video");
+    void video?.play().catch(() => {});
+    return () => {
+      video?.pause();
+      if (dialog.open) dialog.close();
+    };
+  }, [creatorVideo]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setNotifyProduct(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, []);
+
   return (
     <>
       <style>{capturedCSS}</style>
