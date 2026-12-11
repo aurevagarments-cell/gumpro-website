@@ -1088,7 +1088,7 @@ function Index() {
                     <h3 className="gumpro-cmp__category-name">Analítica</h3>
                     <p className="gumpro-cmp__category-desc">Nos ayudan a entender cómo se usa la web y a mejorarla (páginas vistas, navegación, errores, tiempo en sitio).</p>
                   </div>
-                  <label className="gumpro-cmp__toggle">{"\n              "}<input type="checkbox" />{"\n              "}<span className="gumpro-cmp__toggle-track" />{"\n            "}</label>
+                  <label className="gumpro-cmp__toggle">{"\n              "}<input type="checkbox" checked={shell.analyticsCookies} onChange={(event) => shell.setAnalyticsCookies(event.target.checked)} aria-label="Activar cookies de analítica" />{"\n              "}<span className="gumpro-cmp__toggle-track" />{"\n            "}</label>
                 </div>
               </div>
               <div className="gumpro-cmp__category">
