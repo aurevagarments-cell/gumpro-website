@@ -104,3 +104,27 @@ export function useImportedShell() {
     },
   };
 }
+
+export function useImportedNotify() {
+  const [notifyProduct, setNotifyProduct] = useState<string | null>(null);
+  const notifyEmailRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (notifyProduct) notifyEmailRef.current?.focus();
+  }, [notifyProduct]);
+
+  useEffect(() => {
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setNotifyProduct(null);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, []);
+
+  return {
+    notifyEmailRef,
+    notifyProduct,
+    closeNotify: () => setNotifyProduct(null),
+    openNotify: (product: string) => setNotifyProduct(product),
+  };
+}
