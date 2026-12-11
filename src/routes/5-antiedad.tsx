@@ -110,26 +110,19 @@ function Index() {
               </nav>
               <p className={"gp2-sr"} aria-live="polite" aria-atomic="true" id="gp2cat-anuncio" />
               <div className={"gp2cat__cuerpo"}>
-                <ImportedAsideFiltros />
+                <ImportedAsideFiltros filtersOpen={shell.filtersOpen} onClose={shell.closeFilters} />
                 <div className={"gp-grid-wrap gp2cat__rejilla"}>
                   <div id="js-product-list-header" />
                   <div id="js-product-list-top" className={"gp2cat__barra"}>
                     <div className={"gp2cat__acciones"}>
-                      <button type="button" className={"gp2cat__btn js-gp-open-filters"} aria-controls="gp2cat-filtros" aria-expanded="false" aria-label="Filtros">{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className={"gp2cat__n js-gp2-nfiltros"} hidden>0</span>{"\n      "}</button>
+                      <button type="button" className={"gp2cat__btn js-gp-open-filters"} aria-controls="gp2cat-filtros" aria-expanded={shell.filtersOpen} aria-label="Filtros" onClick={shell.openFilters}>{"\n        "}<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" /><circle cx="16" cy="7" r="2" /><circle cx="10" cy="17" r="2" /></svg>{"\n        "}<span>Filtros</span><span className={"gp2cat__n js-gp2-nfiltros"} hidden>0</span>{"\n      "}</button>
                       <div className={"gp2cat__orden"}>
                         <label htmlFor="gp2cat-orden" className={"gp2cat__orden-txt"} id="bb-customSelect-EkdQa-label">Ordenar</label>
                         <div className={"bb-custom-select-container bb-customSelect"}>
-                          <span className={"bb-custom-select-opener"} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-EkdQa-panel" aria-activedescendant="bb-customSelect-EkdQa-selectedOption" aria-labelledby="bb-customSelect-EkdQa-label" tabIndex={0}>
-                            <span>Relevancia</span>
-                          </span>
-                          <select id="gp2cat-orden" className={"js-gp-sort-select js-gp2-orden"} tabIndex={-1} defaultValue="https://gumpro.es/5-antiedad?order=product.position.asc">
+                          <select id="gp2cat-orden" className={"js-gp-sort-select js-gp2-orden"} defaultValue="https://gumpro.es/5-antiedad?order=product.position.asc" onChange={(event) => { const target = new URL(event.target.value, window.location.origin); window.location.assign(`${target.pathname}${target.search}`); }}>
                             <option value="https://gumpro.es/5-antiedad?order=product.position.asc" selected>Relevancia</option>
                             <option value="https://gumpro.es/5-antiedad?order=product.sales.desc">Más vendidos</option>
                           </select>
-                          <div id="bb-customSelect-EkdQa-panel" className={"bb-custom-select-panel"} role="listbox">
-                            <div className={"bb-custom-select-option bb-is-selected bb-has-focus"} role="option" id="bb-customSelect-EkdQa-selectedOption">Relevancia</div>
-                            <div className={"bb-custom-select-option"} role="option">Más vendidos</div>
-                          </div>
                         </div>
                         <svg className={"gp2cat__orden-flecha"} width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                           <path d="m6 9 6 6 6-6" />
@@ -428,13 +421,13 @@ function ImportedNav({ navOpen, onNavToggle, onCartOpen }: { navOpen: boolean; o
   );
 }
 
-function ImportedAsideFiltros() {
+function ImportedAsideFiltros({ filtersOpen, onClose }: { filtersOpen: boolean; onClose: () => void }) {
   return (
-    <aside className={"gp-filters gp2cat__filtros"} id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
+    <aside className={`gp-filters gp2cat__filtros${filtersOpen ? " gp-drawer-open" : ""}`} id="gp2cat-filtros" aria-labelledby="gp2cat-filtros-t">
       <div className={"gp-drawer-grabber"} aria-hidden="true" />
       <div className={"gp-drawer-head"}>
         <h2 id="gp2cat-filtros-t">Filtros</h2>
-        <button type="button" className={"gp-drawer-close js-gp-close-filters"} aria-label="Cerrar los filtros">
+        <button type="button" className={"gp-drawer-close js-gp-close-filters"} aria-label="Cerrar los filtros" onClick={onClose}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
             <path d="M6 6l12 12M18 6 6 18" />
           </svg>
