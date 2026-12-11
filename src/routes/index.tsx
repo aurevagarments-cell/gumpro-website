@@ -402,12 +402,14 @@ function ImportedNav({ navOpen, onNavToggle, onCartOpen }: { navOpen: boolean; o
   );
 }
 
-function ImportedSectionSuplementosQueSTe() {
+const heroWords = ["sí te tomas.", "no dan pereza.", "no piden agua.", "se mastican.", "saben a fruta.", "te apetecen."];
+
+function ImportedSectionSuplementosQueSTe({ activeWord }: { activeWord: number }) {
   return (
     <section className={"hero"} aria-labelledby="h-hero">
       <div className={"hero-txt"}>
         <p className={"eyebrow"}>Oh my Gum!</p>
-        <h1 id="h-hero">Suplementos<span className={"q-d"}> que</span> <span className={"rot"} id="rot"><span className={"rot-i grad"} aria-hidden="true"><span className={"q-m"} />sí te tomas.</span><span className={"rot-i grad"} aria-hidden="true"><span className={"q-m"} />no dan pereza.</span><span className={"rot-i grad on"}><span className={"q-m"} />no piden agua.</span><span className={"rot-i grad"} aria-hidden="true"><span className={"q-m"} />se mastican.</span><span className={"rot-i grad"} aria-hidden="true"><span className={"q-m"} />saben a fruta.</span><span className={"rot-i grad"} aria-hidden="true"><span className={"q-m"} />te apetecen.</span></span></h1>
+        <h1 id="h-hero">Suplementos<span className={"q-d"}> que</span> <span className={"rot"} id="rot">{heroWords.map((word, index) => <span key={word} className={`rot-i grad${activeWord === index ? " on" : ""}`} aria-hidden={activeWord !== index}><span className={"q-m"} />{word}</span>)}</span></h1>
         <p className={"lead"}>Colágeno, magnesio, creatina, omega 3 y luteína, en gominolas con la dosis escrita en grande. Te las tomas en dos segundos y sin agua.</p>
         <div className={"btns"}><a className={"btn buy"} href="#formulas">Elige tu fórmula</a><a className={"btn line"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1">Empezar por Colágeno · 26,90 €</a></div>
         <ul className={"proof"}>
