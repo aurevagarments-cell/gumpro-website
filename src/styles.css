@@ -154,3 +154,89 @@
     color: var(--color-foreground);
   }
 }
+
+/* site-import tokens: begin (generated; re-import replaces this block) */
+/* Imported clone roles use prefixed Tailwind utilities
+   (bg-site-import-primary, text-site-import-foreground, …); edit the
+   --site-import-* variables to restyle the clone. Unprefixed roles theme new UI. */
+:root {
+  --background: oklch(0.98865 0.00264 286.35);
+  --site-import-background: oklch(0.98865 0.00264 286.35);
+  --foreground: oklch(0.14077 0.00439 285.82);
+  --site-import-foreground: oklch(0.14077 0.00439 285.82);
+  --primary: oklch(0.77556 0.1655 72.64);
+  --site-import-primary: oklch(0.77556 0.1655 72.64);
+  --primary-foreground: oklch(0.145 0 0);
+  --site-import-primary-foreground: oklch(0.145 0 0);
+  --accent: oklch(0.6031 0.2339 345.51);
+  --site-import-accent: oklch(0.6031 0.2339 345.51);
+  --border: oklch(0.93214 0.00536 286.3);
+  --site-import-border: oklch(0.93214 0.00536 286.3);
+  --muted-foreground: oklch(0.51448 0.01877 285.72);
+  --site-import-muted-foreground: oklch(0.51448 0.01877 285.72);
+  --card: oklch(0.89623 0.00812 286.23);
+  --site-import-card: oklch(0.89623 0.00812 286.23);
+  --muted: oklch(1 0 0 / 0.22);
+  --site-import-muted: oklch(1 0 0 / 0.22);
+}
+/* Design tokens captured from the imported site, registered as Tailwind
+   utilities (bg-<name>, text-<name>, font-<name>). var() values live in
+   the imported stylesheet's :root. */
+@theme inline {
+  --font-sans: "Inter Gumpro", Inter, Arial, sans-serif;
+  --color-site-import-background: var(--site-import-background);
+  --color-site-import-foreground: var(--site-import-foreground);
+  --color-site-import-primary: var(--site-import-primary);
+  --color-site-import-primary-foreground: var(--site-import-primary-foreground);
+  --color-site-import-accent: var(--site-import-accent);
+  --color-site-import-border: var(--site-import-border);
+  --color-site-import-muted-foreground: var(--site-import-muted-foreground);
+  --color-site-import-card: var(--site-import-card);
+  --color-site-import-muted: var(--site-import-muted);
+  --color-gp2-bg: var(--gp2-bg);
+  --color-gp2-blue: var(--gp2-blue);
+  --font-gp2-font: var(--gp2-font);
+  --color-gp2-ink: var(--gp2-ink);
+  --color-gp2-line: var(--gp2-line);
+  --color-gp2-muted: var(--gp2-muted);
+  --color-gp2-night: var(--gp2-night);
+  --color-gp2-night-2: var(--gp2-night-2);
+  --color-gp2-night-line: var(--gp2-night-line);
+  --color-gp2-pink: var(--gp2-pink);
+  --color-gp2-soft: var(--gp2-soft);
+  --color-gp2-text: var(--gp2-text);
+  --color-gp2-violet: var(--gp2-violet);
+}
+@theme reference {
+  --color-accent: #D9279F;
+  --color-base: #FBFBFD;
+  --color-primary: #09090B;
+  --color-secondary: #9B35EE;
+  --color-surface-dark: #0A0A0A;
+  --color-surface-dark-alt: #111111;
+  --color-text-dark: #09090B;
+  --color-text-light: #FFFFFF;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --font-body: "Inter Gumpro",Inter,Arial,sans-serif;
+  --font-display: "Inter Gumpro",Inter,Arial,sans-serif;
+  --radius-full: 999px;
+  --radius-l: 24px;
+  --radius-m: 16px;
+  --radius-s: 8px;
+  --radius-xl: 32px;
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.14);
+  --shadow-gold: 0 10px 26px -10px rgba(155,53,238,.55);
+  --text-body: 16px;
+  --text-cta: 15px;
+  --text-h2: clamp(28px, 4vw, 48px);
+  --text-h3: clamp(20px, 2.5vw, 30px);
+  --text-hero: clamp(38px, 6vw, 72px);
+  --text-label: 12px;
+  --text-lead: clamp(17px, 1.5vw, 20px);
+  --text-micro: 13px;
+  --text-nav: 14px;
+  --text-small: 14px;
+  --text-stat: clamp(48px, 8vw, 80px);
+}
+/* site-import tokens: end */
