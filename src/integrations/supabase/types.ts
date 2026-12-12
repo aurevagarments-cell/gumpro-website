@@ -14,7 +14,53 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      availability_requests: {
+        Row: {
+          consent: boolean
+          created_at: string
+          email: string
+          id: string
+          product_slug: string
+        }
+        ComputedFields: never
+        Insert: {
+          consent?: boolean
+          created_at?: string
+          email: string
+          id?: string
+          product_slug: string
+        }
+        Update: {
+          consent?: boolean
+          created_at?: string
+          email?: string
+          id?: string
+          product_slug?: string
+        }
+        Relationships: []
+      }
+      shop_carts: {
+        Row: {
+          id: string
+          items: NonNullable<Json>
+          session_hash: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          items?: NonNullable<Json>
+          session_hash: string
+          updated_at?: string
+        }
+        Update: {
+          id?: string
+          items?: NonNullable<Json>
+          session_hash?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

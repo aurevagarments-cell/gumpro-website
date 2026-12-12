@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797035782973,
+      "tag": "0000_independent_shop_carts_and_requests",
+      "breakpoints": true
+    }
+  ]
 }
