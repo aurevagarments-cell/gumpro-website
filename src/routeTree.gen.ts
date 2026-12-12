@@ -18,10 +18,15 @@ import { Route as R6EnergiaRouteImport } from './routes/6-energia'
 import { Route as R7MetabolismoRouteImport } from './routes/7-metabolismo'
 import { Route as R8DescansoYRelajacionRouteImport } from './routes/8-descanso-y-relajacion'
 import { Route as R9MultivitaminasRouteImport } from './routes/9-multivitaminas'
+import { Route as AvisoLegal2RouteImport } from './routes/aviso-legal-2'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as ContactenosRouteImport } from './routes/contactenos'
+import { Route as DerechoDesistimiento5RouteImport } from './routes/derecho-desistimiento-5'
 import { Route as EnviosYDevoluciones1RouteImport } from './routes/envios-y-devoluciones-1'
 import { Route as IdYCalidad9RouteImport } from './routes/id-y-calidad-9'
 import { Route as NuestraHistoria7RouteImport } from './routes/nuestra-historia-7'
 import { Route as PoliticaCookies4RouteImport } from './routes/politica-cookies-4'
+import { Route as PoliticaDeSuscripciones6RouteImport } from './routes/politica-de-suscripciones-6'
 import { Route as PoliticaPrivacidad3RouteImport } from './routes/politica-privacidad-3'
 import { Route as PorQueGominolas8RouteImport } from './routes/por-que-gominolas-8'
 import { Route as AntiedadGvisionGominolasAredsLuteinaZinc6RouteImport } from './routes/antiedad_.gvision-gominolas-areds-luteina-zinc-6'
@@ -75,6 +80,26 @@ const R9MultivitaminasRoute = R9MultivitaminasRouteImport.update({
   path: '/9-multivitaminas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AvisoLegal2Route = AvisoLegal2RouteImport.update({
+  id: '/aviso-legal-2',
+  path: '/aviso-legal-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactenosRoute = ContactenosRouteImport.update({
+  id: '/contactenos',
+  path: '/contactenos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DerechoDesistimiento5Route = DerechoDesistimiento5RouteImport.update({
+  id: '/derecho-desistimiento-5',
+  path: '/derecho-desistimiento-5',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnviosYDevoluciones1Route = EnviosYDevoluciones1RouteImport.update({
   id: '/envios-y-devoluciones-1',
   path: '/envios-y-devoluciones-1',
@@ -95,6 +120,12 @@ const PoliticaCookies4Route = PoliticaCookies4RouteImport.update({
   path: '/politica-cookies-4',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PoliticaDeSuscripciones6Route =
+  PoliticaDeSuscripciones6RouteImport.update({
+    id: '/politica-de-suscripciones-6',
+    path: '/politica-de-suscripciones-6',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PoliticaPrivacidad3Route = PoliticaPrivacidad3RouteImport.update({
   id: '/politica-privacidad-3',
   path: '/politica-privacidad-3',
@@ -146,10 +177,15 @@ export interface FileRoutesByFullPath {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/aviso-legal-2': typeof AvisoLegal2Route
+  '/blog': typeof BlogRoute
+  '/contactenos': typeof ContactenosRoute
+  '/derecho-desistimiento-5': typeof DerechoDesistimiento5Route
   '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
   '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
   '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-de-suscripciones-6': typeof PoliticaDeSuscripciones6Route
   '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
   '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
@@ -168,10 +204,15 @@ export interface FileRoutesByTo {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/aviso-legal-2': typeof AvisoLegal2Route
+  '/blog': typeof BlogRoute
+  '/contactenos': typeof ContactenosRoute
+  '/derecho-desistimiento-5': typeof DerechoDesistimiento5Route
   '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
   '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
   '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-de-suscripciones-6': typeof PoliticaDeSuscripciones6Route
   '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
   '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
@@ -191,10 +232,15 @@ export interface FileRoutesById {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/aviso-legal-2': typeof AvisoLegal2Route
+  '/blog': typeof BlogRoute
+  '/contactenos': typeof ContactenosRoute
+  '/derecho-desistimiento-5': typeof DerechoDesistimiento5Route
   '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
   '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
   '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-de-suscripciones-6': typeof PoliticaDeSuscripciones6Route
   '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
   '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad_/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
@@ -215,10 +261,15 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/aviso-legal-2'
+    | '/blog'
+    | '/contactenos'
+    | '/derecho-desistimiento-5'
     | '/envios-y-devoluciones-1'
     | '/id-y-calidad-9'
     | '/nuestra-historia-7'
     | '/politica-cookies-4'
+    | '/politica-de-suscripciones-6'
     | '/politica-privacidad-3'
     | '/por-que-gominolas-8'
     | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
@@ -237,10 +288,15 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/aviso-legal-2'
+    | '/blog'
+    | '/contactenos'
+    | '/derecho-desistimiento-5'
     | '/envios-y-devoluciones-1'
     | '/id-y-calidad-9'
     | '/nuestra-historia-7'
     | '/politica-cookies-4'
+    | '/politica-de-suscripciones-6'
     | '/politica-privacidad-3'
     | '/por-que-gominolas-8'
     | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
@@ -259,10 +315,15 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/aviso-legal-2'
+    | '/blog'
+    | '/contactenos'
+    | '/derecho-desistimiento-5'
     | '/envios-y-devoluciones-1'
     | '/id-y-calidad-9'
     | '/nuestra-historia-7'
     | '/politica-cookies-4'
+    | '/politica-de-suscripciones-6'
     | '/politica-privacidad-3'
     | '/por-que-gominolas-8'
     | '/antiedad_/gvision-gominolas-areds-luteina-zinc-6'
@@ -282,10 +343,15 @@ export interface RootRouteChildren {
   R7MetabolismoRoute: typeof R7MetabolismoRoute
   R8DescansoYRelajacionRoute: typeof R8DescansoYRelajacionRoute
   R9MultivitaminasRoute: typeof R9MultivitaminasRoute
+  AvisoLegal2Route: typeof AvisoLegal2Route
+  BlogRoute: typeof BlogRoute
+  ContactenosRoute: typeof ContactenosRoute
+  DerechoDesistimiento5Route: typeof DerechoDesistimiento5Route
   EnviosYDevoluciones1Route: typeof EnviosYDevoluciones1Route
   IdYCalidad9Route: typeof IdYCalidad9Route
   NuestraHistoria7Route: typeof NuestraHistoria7Route
   PoliticaCookies4Route: typeof PoliticaCookies4Route
+  PoliticaDeSuscripciones6Route: typeof PoliticaDeSuscripciones6Route
   PoliticaPrivacidad3Route: typeof PoliticaPrivacidad3Route
   PorQueGominolas8Route: typeof PorQueGominolas8Route
   AntiedadGvisionGominolasAredsLuteinaZinc6Route: typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
@@ -360,6 +426,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof R9MultivitaminasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/aviso-legal-2': {
+      id: '/aviso-legal-2'
+      path: '/aviso-legal-2'
+      fullPath: '/aviso-legal-2'
+      preLoaderRoute: typeof AvisoLegal2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contactenos': {
+      id: '/contactenos'
+      path: '/contactenos'
+      fullPath: '/contactenos'
+      preLoaderRoute: typeof ContactenosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/derecho-desistimiento-5': {
+      id: '/derecho-desistimiento-5'
+      path: '/derecho-desistimiento-5'
+      fullPath: '/derecho-desistimiento-5'
+      preLoaderRoute: typeof DerechoDesistimiento5RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/envios-y-devoluciones-1': {
       id: '/envios-y-devoluciones-1'
       path: '/envios-y-devoluciones-1'
@@ -386,6 +480,13 @@ declare module '@tanstack/react-router' {
       path: '/politica-cookies-4'
       fullPath: '/politica-cookies-4'
       preLoaderRoute: typeof PoliticaCookies4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politica-de-suscripciones-6': {
+      id: '/politica-de-suscripciones-6'
+      path: '/politica-de-suscripciones-6'
+      fullPath: '/politica-de-suscripciones-6'
+      preLoaderRoute: typeof PoliticaDeSuscripciones6RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/politica-privacidad-3': {
@@ -450,10 +551,15 @@ const rootRouteChildren: RootRouteChildren = {
   R7MetabolismoRoute: R7MetabolismoRoute,
   R8DescansoYRelajacionRoute: R8DescansoYRelajacionRoute,
   R9MultivitaminasRoute: R9MultivitaminasRoute,
+  AvisoLegal2Route: AvisoLegal2Route,
+  BlogRoute: BlogRoute,
+  ContactenosRoute: ContactenosRoute,
+  DerechoDesistimiento5Route: DerechoDesistimiento5Route,
   EnviosYDevoluciones1Route: EnviosYDevoluciones1Route,
   IdYCalidad9Route: IdYCalidad9Route,
   NuestraHistoria7Route: NuestraHistoria7Route,
   PoliticaCookies4Route: PoliticaCookies4Route,
+  PoliticaDeSuscripciones6Route: PoliticaDeSuscripciones6Route,
   PoliticaPrivacidad3Route: PoliticaPrivacidad3Route,
   PorQueGominolas8Route: PorQueGominolas8Route,
   AntiedadGvisionGominolasAredsLuteinaZinc6Route:
