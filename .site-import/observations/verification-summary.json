@@ -1,0 +1,780 @@
+[
+  {
+    "route": "/",
+    "device": "desktop",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "desktop products submenu opens",
+        "status": "passed"
+      },
+      {
+        "check": "hero gradient rendered",
+        "status": "passed"
+      },
+      {
+        "check": "hero headline rotates",
+        "status": "passed"
+      },
+      {
+        "check": "hero video advances",
+        "status": "passed"
+      },
+      {
+        "check": "stock notification popup opens",
+        "status": "passed"
+      },
+      {
+        "check": "stock notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "creator video advances",
+        "status": "passed"
+      },
+      {
+        "check": "creator video pauses",
+        "status": "passed"
+      },
+      {
+        "check": "creator popup closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/3-productos",
+    "device": "desktop",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "desktop products submenu opens",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/4-cabello-piel-y-unas",
+    "device": "desktop",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "desktop products submenu opens",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/5-antiedad",
+    "device": "desktop",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "desktop products submenu opens",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/6-energia",
+    "device": "desktop",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "desktop products submenu opens",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/",
+    "device": "phone",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu opens",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "hero gradient rendered",
+        "status": "passed"
+      },
+      {
+        "check": "hero headline rotates",
+        "status": "passed"
+      },
+      {
+        "check": "hero video advances",
+        "status": "passed"
+      },
+      {
+        "check": "stock notification popup opens",
+        "status": "passed"
+      },
+      {
+        "check": "stock notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "creator video advances",
+        "status": "passed"
+      },
+      {
+        "check": "creator video pauses",
+        "status": "passed"
+      },
+      {
+        "check": "creator popup closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/3-productos",
+    "device": "phone",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu opens",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters open",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters close",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/4-cabello-piel-y-unas",
+    "device": "phone",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu opens",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters open",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters close",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/5-antiedad",
+    "device": "phone",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu opens",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters open",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters close",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/6-energia",
+    "device": "phone",
+    "checks": [
+      {
+        "check": "main visible",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences opens",
+        "status": "passed"
+      },
+      {
+        "check": "analytics toggle works",
+        "status": "passed"
+      },
+      {
+        "check": "cookie Escape returns to banner",
+        "status": "passed"
+      },
+      {
+        "check": "cookie preferences saved",
+        "status": "passed"
+      },
+      {
+        "check": "cart opens",
+        "status": "passed"
+      },
+      {
+        "check": "cart closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu opens",
+        "status": "passed"
+      },
+      {
+        "check": "phone menu closes with Escape",
+        "status": "passed"
+      },
+      {
+        "check": "native sort only",
+        "status": "passed"
+      },
+      {
+        "check": "native sort visible",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters open",
+        "status": "passed"
+      },
+      {
+        "check": "phone filters close",
+        "status": "passed"
+      },
+      {
+        "check": "category notification opens",
+        "status": "passed"
+      },
+      {
+        "check": "category notification closes",
+        "status": "passed"
+      },
+      {
+        "check": "bottom reached with wheel",
+        "status": "passed"
+      },
+      {
+        "check": "no horizontal overflow",
+        "status": "passed"
+      },
+      {
+        "check": "no broken images",
+        "status": "passed"
+      },
+      {
+        "check": "no runtime errors",
+        "status": "passed"
+      }
+    ],
+    "errors": []
+  }
+]
