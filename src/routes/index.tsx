@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import capturedCSS from "../styles/pages/index.css?raw";
 import { useImportedShell } from "../lib/imported-shell";
+import { useImportedJar } from "../lib/imported-jar";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -24,6 +25,7 @@ function Index() {
   const importedViewportWidth = useSyncExternalStore(subscribeMobile, () => window.innerWidth, () => 1440);
   const isMobile = importedViewportWidth <= 767;
   const shell = useImportedShell();
+  const jar = useImportedJar();
   const [heroWord, setHeroWord] = useState(2);
   const [notifyProduct, setNotifyProduct] = useState<string | null>(null);
   const [creatorVideo, setCreatorVideo] = useState<{ src: string; poster: string; label: string } | null>(null);
@@ -94,7 +96,7 @@ function Index() {
         </div>
       </aside>
       <main id="wrapper" className={"wrapper"}>
-        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
+        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
         <div className={"gp-promo-band-space"} aria-hidden="true" />
         <div className={"gp2 gp2-home"} id="contenido">
           <ImportedSectionSuplementosQueSTe activeWord={heroWord} />
@@ -138,34 +140,31 @@ function Index() {
             </div>
             <p className={"motto rv in"}>La constancia es el ingrediente activo.</p>
           </section>
-          <section className={"scene dark pin live"} id="etiqueta" aria-labelledby="h-etiqueta" data-src="https://gumpro.es/themes/gumpro-2027/assets/img/pr1/f{i}.avif">
+          <section ref={jar.sectionRef} className={`scene dark${jar.enabled ? " pin" : ""}${jar.ready ? " live" : ""}`} data-frame={jar.frame} id="etiqueta" aria-labelledby="h-etiqueta" data-src="https://gumpro.es/themes/gumpro-2027/assets/img/pr1/f{i}.avif">
             <div className={"scene-pin"}>
               <div className={"scene-head"}>
                 <p className={"eyebrow"}>Un frasco Gumpro por dentro · Colágeno</p>
                 <h2 id="h-etiqueta">¿Demasiado rico para ser serio?<br /><span className={"grad"}>Mira la etiqueta.</span></h2>
               </div>
               <div className={"scene-stage"}>
-                <div className={"pt p1"}>
+                <div className={`pt p1${jar.progress >= 0.06 || !jar.enabled ? " on" : ""}`}>
                   <b>60 ositos</b>
                   <span>Un frasco, un mes. Frutos del bosque.</span>
                 </div>
-                <div className={"pt p2"}>
+                <div className={`pt p2${jar.progress >= 0.3 || !jar.enabled ? " on" : ""}`}>
                   <b>Cristal y metal</b>
                   <span>Lo que tomas no se guarda en plástico.</span>
                 </div>
                 <div className={"scene-jar"}>
                   <div className={"glow"} />
                   <img src="/site-assets/a5175dc40cacd6c1.webp" width="800" height="800" loading="lazy" alt="Frasco de cristal de Colágeno de Gumpro lleno de ositos rojos, con su etiqueta" />
-                  <picture style={{ display: "contents" }}>
-                    <source media="(max-width: 767px)" srcSet="/site-assets/a82476674c9a98dd.webp" />
-                    <img width="640" height="640" aria-hidden="true" src="/site-assets/a82476674c9a98dd.webp" data-site-import-static-fallback="canvas" alt="" style={{ width: "100%", height: "100%" }} />
-                  </picture>
+                  <canvas ref={jar.canvasRef} width="640" height="640" aria-hidden="true" />
                 </div>
-                <div className={"pt p3"}>
+                <div className={`pt p3${jar.progress >= 0.52 || !jar.enabled ? " on" : ""}`}>
                   <b>2.000 mg</b>
                   <span>De colágeno por toma. Escrito en grande.</span>
                 </div>
-                <div className={"pt p4"}>
+                <div className={`pt p4${jar.progress >= 0.72 || !jar.enabled ? " on" : ""}`}>
                   <b>9 activos</b>
                   <span>Cada uno con su cantidad en la etiqueta.</span>
                 </div>

@@ -293,7 +293,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/22a3b13aa73d25da.webp" type="image/webp" />
               <img src="/site-assets/b544caa2bbfc0bda.jpg" alt="Frasco de Colágeno de Gumpro, 60 gominolas" width="250" height="250" loading="lazy" />
@@ -302,10 +302,10 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Frutos del Bosque</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className="gp-p-price">
                   26,90 €
               </span></div>
-          <a className="gp-p-promo" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
+          <a className="gp-p-promo" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
           <div className="gp-p-cat">Cabello, piel y uñas</div>
           <ul className="gp-benefits">
             <li className="gp-benefit">Piel firme y joven</li>
@@ -325,7 +325,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/e8015e46d2bb7609.webp" type="image/webp" />
               <img src="/site-assets/32de182aa471506f.jpg" alt="triple-magnesio" width="250" height="250" loading="lazy" />
@@ -334,7 +334,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Arándanos</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className="gp-p-price">
                   25,90 €
               </span></div>
           <div className="gp-p-cat">Descanso y relajación</div>
@@ -358,7 +358,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/metabolismo/omega-3-gummies-corazon-cerebro-3-9#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/metabolismo/omega-3-gummies-corazon-cerebro-3#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/295db8a96ee1ca1a.webp" type="image/webp" />
               <img src="/site-assets/6c210a07ba9e8908.jpg" alt="omega-3" width="250" height="250" loading="lazy" />
@@ -367,7 +367,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/metabolismo/omega-3-gummies-corazon-cerebro-3-9#/1-frecuencia_de_envio-compra_unica">Omega 3</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/metabolismo/omega-3-gummies-corazon-cerebro-3#/1-frecuencia_de_envio-compra_unica">Omega 3</a><span className="gp-p-price">
                   27,90 €
               </span></div>
           <div className="gp-p-cat">Metabolismo</div>
@@ -391,7 +391,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/energia/creatina-gummies-fuerza-rendimiento-5-17#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/energia/creatina-gummies-fuerza-rendimiento-5#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/1fb56b8d2c34ec0f.webp" type="image/webp" />
               <img src="/site-assets/baeba7d570c5e052.jpg" alt="Gumpro Creatine 4500 mg: frasco de 90 gominolas de creatina monohidrato sabor lima-limón" width="250" height="250" loading="lazy" />
@@ -400,7 +400,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/energia/creatina-gummies-fuerza-rendimiento-5-17#/1-frecuencia_de_envio-compra_unica">Creatina monohidrato</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/energia/creatina-gummies-fuerza-rendimiento-5#/1-frecuencia_de_envio-compra_unica">Creatina monohidrato</a><span className="gp-p-price">
                   28,49 €
               </span></div>
           <div className="gp-p-cat">Energía</div>
@@ -424,7 +424,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/4e98ea2d45e96c82.webp" type="image/webp" />
               <img src="/site-assets/1a5abdeaea582f46.jpg" alt="Vision en Gominolas AREDS + Luteína y Zinc | Gumpro" width="250" height="250" loading="lazy" />
@@ -433,7 +433,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className="gp-p-price">
                   31,41 €
               </span></div>
           <div className="gp-p-cat">Antiedad</div>
@@ -772,7 +772,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/22a3b13aa73d25da.webp" type="image/webp" />
               <img src="/site-assets/b544caa2bbfc0bda.jpg" alt="Frasco de Colágeno de Gumpro, 60 gominolas" width="250" height="250" loading="lazy" />
@@ -781,10 +781,10 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Frutos del Bosque</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className="gp-p-price">
                   26,90 €
               </span></div>
-          <a className="gp-p-promo" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
+          <a className="gp-p-promo" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
           <div className="gp-p-cat">Cabello, piel y uñas</div>
           <ul className="gp-benefits">
             <li className="gp-benefit">Piel firme y joven</li>
@@ -804,7 +804,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/e8015e46d2bb7609.webp" type="image/webp" />
               <img src="/site-assets/32de182aa471506f.jpg" alt="triple-magnesio" width="250" height="250" loading="lazy" />
@@ -813,7 +813,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Arándanos</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className="gp-p-price">
                   25,90 €
               </span></div>
           <div className="gp-p-cat">Descanso y relajación</div>
@@ -837,7 +837,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/metabolismo/omega-3-gummies-corazon-cerebro-3-9#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/metabolismo/omega-3-gummies-corazon-cerebro-3#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/295db8a96ee1ca1a.webp" type="image/webp" />
               <img src="/site-assets/6c210a07ba9e8908.jpg" alt="omega-3" width="250" height="250" loading="lazy" />
@@ -846,7 +846,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/metabolismo/omega-3-gummies-corazon-cerebro-3-9#/1-frecuencia_de_envio-compra_unica">Omega 3</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/metabolismo/omega-3-gummies-corazon-cerebro-3#/1-frecuencia_de_envio-compra_unica">Omega 3</a><span className="gp-p-price">
                   27,90 €
               </span></div>
           <div className="gp-p-cat">Metabolismo</div>
@@ -870,7 +870,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/energia/creatina-gummies-fuerza-rendimiento-5-17#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/energia/creatina-gummies-fuerza-rendimiento-5#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/1fb56b8d2c34ec0f.webp" type="image/webp" />
               <img src="/site-assets/baeba7d570c5e052.jpg" alt="Gumpro Creatine 4500 mg: frasco de 90 gominolas de creatina monohidrato sabor lima-limón" width="250" height="250" loading="lazy" />
@@ -879,7 +879,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/energia/creatina-gummies-fuerza-rendimiento-5-17#/1-frecuencia_de_envio-compra_unica">Creatina monohidrato</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/energia/creatina-gummies-fuerza-rendimiento-5#/1-frecuencia_de_envio-compra_unica">Creatina monohidrato</a><span className="gp-p-price">
                   28,49 €
               </span></div>
           <div className="gp-p-cat">Energía</div>
@@ -903,7 +903,7 @@ function Index() {
               </svg>
             </button>
           </div>
-          <a className="gp-product-media" aria-hidden="true" href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+          <a className="gp-product-media" aria-hidden="true" href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
             <picture>
               <source srcSet="/site-assets/4e98ea2d45e96c82.webp" type="image/webp" />
               <img src="/site-assets/1a5abdeaea582f46.jpg" alt="Vision en Gominolas AREDS + Luteína y Zinc | Gumpro" width="250" height="250" loading="lazy" />
@@ -912,7 +912,7 @@ function Index() {
               <span className="gp-pt gp-pt--lav">Lima &amp; Limón</span>
             </div>
           </a>
-          <div className="gp-p-name"><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className="gp-p-price">
+          <div className="gp-p-name"><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className="gp-p-price">
                   31,41 €
               </span></div>
           <div className="gp-p-cat">Antiedad</div>
@@ -1022,7 +1022,7 @@ function Index() {
         </div>
       </aside>
       <main className="wrapper" id="wrapper">
-        <a className="gp-promo-band gp-promo-band--cd whitespace-nowrap" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className="gp-promo-band__name">Special Christmas</span>{"\n        "}<span className="gp-promo-band__txt text-ellipsis"><span className="gp-promo-band__prod">Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className="gp-promo-band__cd whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className="gp-promo-band__cta"><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
+        <a className="gp-promo-band gp-promo-band--cd whitespace-nowrap" href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className="gp-promo-band__name">Special Christmas</span>{"\n        "}<span className="gp-promo-band__txt text-ellipsis"><span className="gp-promo-band__prod">Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className="gp-promo-band__cd whitespace-nowrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className="gp-promo-band__cta"><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
         <div className="gp-promo-band-space" aria-hidden="true" />
         <div className={"\x63olumns-container"}>
           <div className={"center-column page \x63ol-md-8 \x63ol-lg-9"} id="center-column">
