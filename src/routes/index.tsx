@@ -242,7 +242,7 @@ function Index() {
       )}
       <div id="footer">
         <ImportedFooter />
-        <div className={"notify-modal-backdrop"} id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden={!notifyProduct} onClick={(event) => { if (event.target === event.currentTarget) setNotifyProduct(null); }}>
+        <div className={`notify-modal-backdrop${notifyProduct ? " active" : ""}`} id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden={!notifyProduct} onClick={(event) => { if (event.target === event.currentTarget) setNotifyProduct(null); }}>
           <div className={"notify-modal"}>
             <button type="button" className={"notify-modal-close"} id="notifyClose" aria-label="Cerrar" onClick={() => setNotifyProduct(null)}>×</button>
             <div className={"notify-modal-content"} id="notifyModalContent">

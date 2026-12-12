@@ -1103,6 +1103,7 @@ body#index .breadcrumb { display: none !important; }
 
 .notify-modal-backdrop { position: fixed; inset: 0px; z-index: 9999; background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity 0.25s; padding: 20px; }
 .notify-modal-backdrop[hidden] { display: none; }
+.notify-modal-backdrop.active { opacity: 1; pointer-events: auto; }
 
 .notify-modal { background: var(--color-primary,#3B233D); border-radius: 18px; padding: 40px 36px; max-width: 440px; width: 100%; position: relative; transform: translateY(20px) scale(0.97); transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); box-shadow: rgba(0, 0, 0, 0.4) 0px 20px 60px; color: rgb(255, 255, 255); }
 .notify-modal-backdrop.active .notify-modal { transform: translateY(0px) scale(1); }
