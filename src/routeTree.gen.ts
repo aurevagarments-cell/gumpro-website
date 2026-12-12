@@ -18,7 +18,12 @@ import { Route as R6EnergiaRouteImport } from './routes/6-energia'
 import { Route as R7MetabolismoRouteImport } from './routes/7-metabolismo'
 import { Route as R8DescansoYRelajacionRouteImport } from './routes/8-descanso-y-relajacion'
 import { Route as R9MultivitaminasRouteImport } from './routes/9-multivitaminas'
+import { Route as EnviosYDevoluciones1RouteImport } from './routes/envios-y-devoluciones-1'
+import { Route as IdYCalidad9RouteImport } from './routes/id-y-calidad-9'
 import { Route as NuestraHistoria7RouteImport } from './routes/nuestra-historia-7'
+import { Route as PoliticaCookies4RouteImport } from './routes/politica-cookies-4'
+import { Route as PoliticaPrivacidad3RouteImport } from './routes/politica-privacidad-3'
+import { Route as PorQueGominolas8RouteImport } from './routes/por-que-gominolas-8'
 import { Route as AntiedadGvisionGominolasAredsLuteinaZinc6RouteImport } from './routes/antiedad_.gvision-gominolas-areds-luteina-zinc-6'
 import { Route as CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1RouteImport } from './routes/cabello-piel-y-unas_.collagen-vitaminas-para-cabello-piel-y-unas-1'
 import { Route as DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2RouteImport } from './routes/descanso-y-relajacion_.triple-magnesio-gummies-descanso-energia-2'
@@ -70,9 +75,34 @@ const R9MultivitaminasRoute = R9MultivitaminasRouteImport.update({
   path: '/9-multivitaminas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnviosYDevoluciones1Route = EnviosYDevoluciones1RouteImport.update({
+  id: '/envios-y-devoluciones-1',
+  path: '/envios-y-devoluciones-1',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IdYCalidad9Route = IdYCalidad9RouteImport.update({
+  id: '/id-y-calidad-9',
+  path: '/id-y-calidad-9',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NuestraHistoria7Route = NuestraHistoria7RouteImport.update({
   id: '/nuestra-historia-7',
   path: '/nuestra-historia-7',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PoliticaCookies4Route = PoliticaCookies4RouteImport.update({
+  id: '/politica-cookies-4',
+  path: '/politica-cookies-4',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PoliticaPrivacidad3Route = PoliticaPrivacidad3RouteImport.update({
+  id: '/politica-privacidad-3',
+  path: '/politica-privacidad-3',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PorQueGominolas8Route = PorQueGominolas8RouteImport.update({
+  id: '/por-que-gominolas-8',
+  path: '/por-que-gominolas-8',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AntiedadGvisionGominolasAredsLuteinaZinc6Route =
@@ -116,7 +146,12 @@ export interface FileRoutesByFullPath {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
+  '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
+  '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
+  '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
   '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
   '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
@@ -133,7 +168,12 @@ export interface FileRoutesByTo {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
+  '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
+  '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
+  '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
   '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
   '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
@@ -151,7 +191,12 @@ export interface FileRoutesById {
   '/7-metabolismo': typeof R7MetabolismoRoute
   '/8-descanso-y-relajacion': typeof R8DescansoYRelajacionRoute
   '/9-multivitaminas': typeof R9MultivitaminasRoute
+  '/envios-y-devoluciones-1': typeof EnviosYDevoluciones1Route
+  '/id-y-calidad-9': typeof IdYCalidad9Route
   '/nuestra-historia-7': typeof NuestraHistoria7Route
+  '/politica-cookies-4': typeof PoliticaCookies4Route
+  '/politica-privacidad-3': typeof PoliticaPrivacidad3Route
+  '/por-que-gominolas-8': typeof PorQueGominolas8Route
   '/antiedad_/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
   '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
   '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
@@ -170,7 +215,12 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/envios-y-devoluciones-1'
+    | '/id-y-calidad-9'
     | '/nuestra-historia-7'
+    | '/politica-cookies-4'
+    | '/politica-privacidad-3'
+    | '/por-que-gominolas-8'
     | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
     | '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
     | '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
@@ -187,7 +237,12 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/envios-y-devoluciones-1'
+    | '/id-y-calidad-9'
     | '/nuestra-historia-7'
+    | '/politica-cookies-4'
+    | '/politica-privacidad-3'
+    | '/por-que-gominolas-8'
     | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
     | '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
     | '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
@@ -204,7 +259,12 @@ export interface FileRouteTypes {
     | '/7-metabolismo'
     | '/8-descanso-y-relajacion'
     | '/9-multivitaminas'
+    | '/envios-y-devoluciones-1'
+    | '/id-y-calidad-9'
     | '/nuestra-historia-7'
+    | '/politica-cookies-4'
+    | '/politica-privacidad-3'
+    | '/por-que-gominolas-8'
     | '/antiedad_/gvision-gominolas-areds-luteina-zinc-6'
     | '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1'
     | '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2'
@@ -222,7 +282,12 @@ export interface RootRouteChildren {
   R7MetabolismoRoute: typeof R7MetabolismoRoute
   R8DescansoYRelajacionRoute: typeof R8DescansoYRelajacionRoute
   R9MultivitaminasRoute: typeof R9MultivitaminasRoute
+  EnviosYDevoluciones1Route: typeof EnviosYDevoluciones1Route
+  IdYCalidad9Route: typeof IdYCalidad9Route
   NuestraHistoria7Route: typeof NuestraHistoria7Route
+  PoliticaCookies4Route: typeof PoliticaCookies4Route
+  PoliticaPrivacidad3Route: typeof PoliticaPrivacidad3Route
+  PorQueGominolas8Route: typeof PorQueGominolas8Route
   AntiedadGvisionGominolasAredsLuteinaZinc6Route: typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
   CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route: typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
   DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route: typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
@@ -295,11 +360,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof R9MultivitaminasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/envios-y-devoluciones-1': {
+      id: '/envios-y-devoluciones-1'
+      path: '/envios-y-devoluciones-1'
+      fullPath: '/envios-y-devoluciones-1'
+      preLoaderRoute: typeof EnviosYDevoluciones1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/id-y-calidad-9': {
+      id: '/id-y-calidad-9'
+      path: '/id-y-calidad-9'
+      fullPath: '/id-y-calidad-9'
+      preLoaderRoute: typeof IdYCalidad9RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/nuestra-historia-7': {
       id: '/nuestra-historia-7'
       path: '/nuestra-historia-7'
       fullPath: '/nuestra-historia-7'
       preLoaderRoute: typeof NuestraHistoria7RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politica-cookies-4': {
+      id: '/politica-cookies-4'
+      path: '/politica-cookies-4'
+      fullPath: '/politica-cookies-4'
+      preLoaderRoute: typeof PoliticaCookies4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politica-privacidad-3': {
+      id: '/politica-privacidad-3'
+      path: '/politica-privacidad-3'
+      fullPath: '/politica-privacidad-3'
+      preLoaderRoute: typeof PoliticaPrivacidad3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/por-que-gominolas-8': {
+      id: '/por-que-gominolas-8'
+      path: '/por-que-gominolas-8'
+      fullPath: '/por-que-gominolas-8'
+      preLoaderRoute: typeof PorQueGominolas8RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/antiedad_/gvision-gominolas-areds-luteina-zinc-6': {
@@ -350,7 +450,12 @@ const rootRouteChildren: RootRouteChildren = {
   R7MetabolismoRoute: R7MetabolismoRoute,
   R8DescansoYRelajacionRoute: R8DescansoYRelajacionRoute,
   R9MultivitaminasRoute: R9MultivitaminasRoute,
+  EnviosYDevoluciones1Route: EnviosYDevoluciones1Route,
+  IdYCalidad9Route: IdYCalidad9Route,
   NuestraHistoria7Route: NuestraHistoria7Route,
+  PoliticaCookies4Route: PoliticaCookies4Route,
+  PoliticaPrivacidad3Route: PoliticaPrivacidad3Route,
+  PorQueGominolas8Route: PorQueGominolas8Route,
   AntiedadGvisionGominolasAredsLuteinaZinc6Route:
     AntiedadGvisionGominolasAredsLuteinaZinc6Route,
   CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route:
