@@ -14,6 +14,11 @@ import { Route as R3ProductosRouteImport } from './routes/3-productos'
 import { Route as R4CabelloPielYUnasRouteImport } from './routes/4-cabello-piel-y-unas'
 import { Route as R5AntiedadRouteImport } from './routes/5-antiedad'
 import { Route as R6EnergiaRouteImport } from './routes/6-energia'
+import { Route as AntiedadGvisionGominolasAredsLuteinaZinc6RouteImport } from './routes/antiedad_.gvision-gominolas-areds-luteina-zinc-6'
+import { Route as CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1RouteImport } from './routes/cabello-piel-y-unas_.collagen-vitaminas-para-cabello-piel-y-unas-1'
+import { Route as DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2RouteImport } from './routes/descanso-y-relajacion_.triple-magnesio-gummies-descanso-energia-2'
+import { Route as EnergiaCreatinaGummiesFuerzaRendimiento5RouteImport } from './routes/energia_.creatina-gummies-fuerza-rendimiento-5'
+import { Route as MetabolismoOmega3GummiesCorazonCerebro3RouteImport } from './routes/metabolismo_.omega-3-gummies-corazon-cerebro-3'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -40,6 +45,36 @@ const R6EnergiaRoute = R6EnergiaRouteImport.update({
   path: '/6-energia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AntiedadGvisionGominolasAredsLuteinaZinc6Route =
+  AntiedadGvisionGominolasAredsLuteinaZinc6RouteImport.update({
+    id: '/antiedad_/gvision-gominolas-areds-luteina-zinc-6',
+    path: '/antiedad/gvision-gominolas-areds-luteina-zinc-6',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route =
+  CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1RouteImport.update({
+    id: '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1',
+    path: '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route =
+  DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2RouteImport.update({
+    id: '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2',
+    path: '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnergiaCreatinaGummiesFuerzaRendimiento5Route =
+  EnergiaCreatinaGummiesFuerzaRendimiento5RouteImport.update({
+    id: '/energia_/creatina-gummies-fuerza-rendimiento-5',
+    path: '/energia/creatina-gummies-fuerza-rendimiento-5',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MetabolismoOmega3GummiesCorazonCerebro3Route =
+  MetabolismoOmega3GummiesCorazonCerebro3RouteImport.update({
+    id: '/metabolismo_/omega-3-gummies-corazon-cerebro-3',
+    path: '/metabolismo/omega-3-gummies-corazon-cerebro-3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -47,6 +82,11 @@ export interface FileRoutesByFullPath {
   '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
   '/5-antiedad': typeof R5AntiedadRoute
   '/6-energia': typeof R6EnergiaRoute
+  '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
+  '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
+  '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
+  '/energia/creatina-gummies-fuerza-rendimiento-5': typeof EnergiaCreatinaGummiesFuerzaRendimiento5Route
+  '/metabolismo/omega-3-gummies-corazon-cerebro-3': typeof MetabolismoOmega3GummiesCorazonCerebro3Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -54,6 +94,11 @@ export interface FileRoutesByTo {
   '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
   '/5-antiedad': typeof R5AntiedadRoute
   '/6-energia': typeof R6EnergiaRoute
+  '/antiedad/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
+  '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
+  '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
+  '/energia/creatina-gummies-fuerza-rendimiento-5': typeof EnergiaCreatinaGummiesFuerzaRendimiento5Route
+  '/metabolismo/omega-3-gummies-corazon-cerebro-3': typeof MetabolismoOmega3GummiesCorazonCerebro3Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -62,6 +107,11 @@ export interface FileRoutesById {
   '/4-cabello-piel-y-unas': typeof R4CabelloPielYUnasRoute
   '/5-antiedad': typeof R5AntiedadRoute
   '/6-energia': typeof R6EnergiaRoute
+  '/antiedad_/gvision-gominolas-areds-luteina-zinc-6': typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
+  '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1': typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
+  '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2': typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
+  '/energia_/creatina-gummies-fuerza-rendimiento-5': typeof EnergiaCreatinaGummiesFuerzaRendimiento5Route
+  '/metabolismo_/omega-3-gummies-corazon-cerebro-3': typeof MetabolismoOmega3GummiesCorazonCerebro3Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -71,6 +121,11 @@ export interface FileRouteTypes {
     | '/4-cabello-piel-y-unas'
     | '/5-antiedad'
     | '/6-energia'
+    | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
+    | '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
+    | '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
+    | '/energia/creatina-gummies-fuerza-rendimiento-5'
+    | '/metabolismo/omega-3-gummies-corazon-cerebro-3'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -78,6 +133,11 @@ export interface FileRouteTypes {
     | '/4-cabello-piel-y-unas'
     | '/5-antiedad'
     | '/6-energia'
+    | '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
+    | '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
+    | '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
+    | '/energia/creatina-gummies-fuerza-rendimiento-5'
+    | '/metabolismo/omega-3-gummies-corazon-cerebro-3'
   id:
     | '__root__'
     | '/'
@@ -85,6 +145,11 @@ export interface FileRouteTypes {
     | '/4-cabello-piel-y-unas'
     | '/5-antiedad'
     | '/6-energia'
+    | '/antiedad_/gvision-gominolas-areds-luteina-zinc-6'
+    | '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1'
+    | '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2'
+    | '/energia_/creatina-gummies-fuerza-rendimiento-5'
+    | '/metabolismo_/omega-3-gummies-corazon-cerebro-3'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -93,6 +158,11 @@ export interface RootRouteChildren {
   R4CabelloPielYUnasRoute: typeof R4CabelloPielYUnasRoute
   R5AntiedadRoute: typeof R5AntiedadRoute
   R6EnergiaRoute: typeof R6EnergiaRoute
+  AntiedadGvisionGominolasAredsLuteinaZinc6Route: typeof AntiedadGvisionGominolasAredsLuteinaZinc6Route
+  CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route: typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route
+  DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route: typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route
+  EnergiaCreatinaGummiesFuerzaRendimiento5Route: typeof EnergiaCreatinaGummiesFuerzaRendimiento5Route
+  MetabolismoOmega3GummiesCorazonCerebro3Route: typeof MetabolismoOmega3GummiesCorazonCerebro3Route
 }
 
 declare module '@tanstack/react-router' {
@@ -132,6 +202,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof R6EnergiaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/antiedad_/gvision-gominolas-areds-luteina-zinc-6': {
+      id: '/antiedad_/gvision-gominolas-areds-luteina-zinc-6'
+      path: '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
+      fullPath: '/antiedad/gvision-gominolas-areds-luteina-zinc-6'
+      preLoaderRoute: typeof AntiedadGvisionGominolasAredsLuteinaZinc6RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1': {
+      id: '/cabello-piel-y-unas_/collagen-vitaminas-para-cabello-piel-y-unas-1'
+      path: '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
+      fullPath: '/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1'
+      preLoaderRoute: typeof CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2': {
+      id: '/descanso-y-relajacion_/triple-magnesio-gummies-descanso-energia-2'
+      path: '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
+      fullPath: '/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2'
+      preLoaderRoute: typeof DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/energia_/creatina-gummies-fuerza-rendimiento-5': {
+      id: '/energia_/creatina-gummies-fuerza-rendimiento-5'
+      path: '/energia/creatina-gummies-fuerza-rendimiento-5'
+      fullPath: '/energia/creatina-gummies-fuerza-rendimiento-5'
+      preLoaderRoute: typeof EnergiaCreatinaGummiesFuerzaRendimiento5RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/metabolismo_/omega-3-gummies-corazon-cerebro-3': {
+      id: '/metabolismo_/omega-3-gummies-corazon-cerebro-3'
+      path: '/metabolismo/omega-3-gummies-corazon-cerebro-3'
+      fullPath: '/metabolismo/omega-3-gummies-corazon-cerebro-3'
+      preLoaderRoute: typeof MetabolismoOmega3GummiesCorazonCerebro3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -141,6 +246,16 @@ const rootRouteChildren: RootRouteChildren = {
   R4CabelloPielYUnasRoute: R4CabelloPielYUnasRoute,
   R5AntiedadRoute: R5AntiedadRoute,
   R6EnergiaRoute: R6EnergiaRoute,
+  AntiedadGvisionGominolasAredsLuteinaZinc6Route:
+    AntiedadGvisionGominolasAredsLuteinaZinc6Route,
+  CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route:
+    CabelloPielYUnasCollagenVitaminasParaCabelloPielYUnas1Route,
+  DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route:
+    DescansoYRelajacionTripleMagnesioGummiesDescansoEnergia2Route,
+  EnergiaCreatinaGummiesFuerzaRendimiento5Route:
+    EnergiaCreatinaGummiesFuerzaRendimiento5Route,
+  MetabolismoOmega3GummiesCorazonCerebro3Route:
+    MetabolismoOmega3GummiesCorazonCerebro3Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
