@@ -47,7 +47,7 @@ function Index() {
         </div>
       </aside>
       <main id="wrapper" className={"wrapper"}>
-        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
+        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
         <div className={"gp-promo-band-space"} aria-hidden="true" />
         <div className={"\x63olumns-container"}>
           <div id="center-column" className={"center-column page \x63ol-md-8 \x63ol-lg-9"}>
@@ -140,7 +140,7 @@ function Index() {
                             </svg>
                           </button>
                         </div>
-                        <a aria-hidden="true" className={"gp-product-media"} href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+                        <a aria-hidden="true" className={"gp-product-media"} href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
                           <picture>
                             <source srcSet="/site-assets/e8015e46d2bb7609.webp" type="image/webp" />
                             <img src="/site-assets/32de182aa471506f.jpg" alt="triple-magnesio" width="250" height="250" loading="lazy" />
@@ -149,7 +149,7 @@ function Index() {
                             <span className={"gp-pt gp-pt--lav"}>Arándanos</span>
                           </div>
                         </a>
-                        <div className={"gp-p-name"}><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2-5#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className={"gp-p-price"}>
+                        <div className={"gp-p-name"}><a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2#/1-frecuencia_de_envio-compra_unica">Triple Magnesio</a><span className={"gp-p-price"}>
                         25,90 €
                     </span></div>
                         <div className={"gp-p-cat"}>Descanso y relajación</div>

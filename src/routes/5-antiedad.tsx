@@ -59,7 +59,7 @@ function Index() {
         </div>
       </aside>
       <main id="wrapper" className={"wrapper"}>
-        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
+        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
         <div className={"gp-promo-band-space"} aria-hidden="true" />
         <div className={"\x63olumns-container"}>
           <div id="center-column" className={"center-column page \x63ol-md-8 \x63ol-lg-9"}>
@@ -146,7 +146,7 @@ function Index() {
                             </svg>
                           </button>
                         </div>
-                        <a aria-hidden="true" className={"gp-product-media"} href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+                        <a aria-hidden="true" className={"gp-product-media"} href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
                           <picture>
                             <source srcSet="/site-assets/4e98ea2d45e96c82.webp" type="image/webp" />
                             <img src="/site-assets/1a5abdeaea582f46.jpg" alt="Vision en Gominolas AREDS + Luteína y Zinc | Gumpro" width="250" height="250" loading="lazy" />
@@ -155,7 +155,7 @@ function Index() {
                             <span className={"gp-pt gp-pt--lav"}>Lima &amp; Limón</span>
                           </div>
                         </a>
-                        <div className={"gp-p-name"}><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6-21#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className={"gp-p-price"}>
+                        <div className={"gp-p-name"}><a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6#/1-frecuencia_de_envio-compra_unica">G-Vision</a><span className={"gp-p-price"}>
                         31,41 €
                     </span></div>
                         <div className={"gp-p-cat"}>Antiedad</div>
@@ -560,7 +560,7 @@ function ImportedArticle() {
           </svg>
         </button>
       </div>
-      <a aria-hidden="true" className={"gp-product-media"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
+      <a aria-hidden="true" className={"gp-product-media"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica" tabIndex={-1}>
         <picture>
           <source srcSet="/site-assets/22a3b13aa73d25da.webp" type="image/webp" />
           <img src="/site-assets/b544caa2bbfc0bda.jpg" alt="Frasco de Colágeno de Gumpro, 60 gominolas" width="250" height="250" loading="lazy" />
@@ -569,10 +569,10 @@ function ImportedArticle() {
           <span className={"gp-pt gp-pt--lav"}>Frutos del Bosque</span>
         </div>
       </a>
-      <div className={"gp-p-name"}><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className={"gp-p-price"}>
+      <div className={"gp-p-name"}><a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/1-frecuencia_de_envio-compra_unica">Colágeno</a><span className={"gp-p-price"}>
                       26,90 €
                   </span></div>
-      <a className={"gp-p-promo"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
+      <a className={"gp-p-promo"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1#/frecuencia_de_envio-compra_unica">2.º frasco al 50 % y 3×2</a>
       <div className={"gp-p-cat"}>Cabello, piel y uñas</div>
       <ul className={"gp-benefits"}>
         <li className={"gp-benefit"}>Piel firme y joven</li>
