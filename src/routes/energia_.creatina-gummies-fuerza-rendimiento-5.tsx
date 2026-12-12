@@ -1,0 +1,874 @@
+import type { CSSProperties } from "react";
+import { useEffect } from "react";
+import { useSyncExternalStore } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+import capturedCSS from "../styles/pages/energia.creatina-gummies-fuerza-rendimiento-5.css?raw";
+
+export const Route = createFileRoute("/energia_/creatina-gummies-fuerza-rendimiento-5")({
+  head: () => ({ meta: [{ title: "Gominolas de creatina monohidrato 4.500 mg | Gumpro" }] }),
+  staticData: { importedDocument: { html: { "className": "js", "lang": "es-ES" }, body: { "className": "lang-es country-es currency-eur layout-full-width page-product tax-display-enabled product-id-5 product-creatina-monohidrato product-id-category-6 product-id-manufacturer-1 product-id-supplier-0 product-available-for-order", "id": "product" } } },
+  component: Index,
+});
+
+function Index() {
+  const importedViewportWidth = useSyncExternalStore(subscribeMobile, () => window.innerWidth, () => 1440);
+  const isMobile = importedViewportWidth <= 767;
+  useImportedLayout();
+  return (
+    <>
+      <style>{capturedCSS}</style>
+      <header className={importedViewportWidth <= 767 ? "header is-open" : "header"} id="header">
+        <ImportedNav />
+      </header>
+      <div id="sideCartOverlay" className={"side-cart-overlay"} aria-hidden="true" />
+      <aside id="sideCart" className={"side-cart"} role="dialog" aria-modal="true" aria-label="Carrito de compra">
+        <div id="sideCartInner" className={"side-cart-inner"}>
+          <div className={"side-cart-header"}>
+            <p className={"side-cart-title"}>
+              Mi carrito
+                    </p>
+            <button id="sideCartClose" className={"side-cart-close"} type="button" aria-label="Cerrar carrito">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+          <div className={"side-cart-empty"}>
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <p className={"side-cart-empty-title"}>Tu carrito está vacío</p>
+            <p className={"side-cart-empty-sub"}>Añade productos para continuar</p>
+            <a className={"side-cart-continue-btn"} href="/">Seguir comprando</a>
+          </div>
+        </div>
+      </aside>
+      <main id="wrapper" className={"wrapper"}>
+        <a className={"gp-promo-band gp-promo-band--cd"} href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1-1#/frecuencia_de_envio-compra_unica">{"\n        "}<span className={"gp-promo-band__name"}>Special Christmas</span>{"\n        "}<span className={"gp-promo-band__txt"}><span className={"gp-promo-band__prod"}>Colágeno: </span>2.º frasco al 50 % y 3×2</span>{"\n        "}<span className={"gp-promo-band__cd"}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.2 2" /></svg><i>termina en </i><b>1 día 23 h</b></span>{"        "}<span className={"gp-promo-band__cta"}><span>Ver oferta</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>{"\n      "}</a>
+        <div className={"gp-promo-band-space"} aria-hidden="true" />
+        <div className={"gp2 gp2-ficha gp2-gama"} id="contenido">
+          <ImportedSectionCreatinaEnGominolasQue />
+          <div className={"ticker"} aria-hidden="true">
+            <div className={"track"}><span>Envío gratis siempre</span><span>4.500 mg de creatina por toma</span><span>Formulado en España</span><span>Frasco de cristal</span><span>30 días para probarlo</span><span>Sabor lima-limón</span><span>Envío gratis siempre</span><span>4.500 mg de creatina por toma</span><span>Formulado en España</span><span>Frasco de cristal</span><span>30 días para probarlo</span><span>Sabor lima-limón</span></div>
+          </div>
+          <ImportedSectionCreatinaMonohidratoenOsitos />
+          <section className={"sec acts-sec"} id="ingredientes" aria-labelledby="h-ing">
+            <div className={"head rv in"}>
+              <div>
+                <p className={"eyebrow"}>Uno a uno</p>
+                <h2 id="h-ing">Cada activo,<br /><span className={"grad"}>con su cantidad.</span></h2>
+              </div>
+              <p>Lo que lleva, cuánto lleva y para qué está. Cantidades por toma diaria de tres ositos.</p>
+            </div>
+            <ul className={"actv"}>
+              <li className={"actv-c rv big b-yel in"} style={{ "--i": "0" } as CSSProperties}>
+                <p className={"actv-d"}><b>4.500</b> mg</p>
+                <h3>Creatina monohidrato</h3>
+                <p>Aumenta el rendimiento físico en series sucesivas de ejercicios breves de alta intensidad. El efecto se obtiene con 3 g diarios, en adultos que hacen ejercicio de alta intensidad.</p>
+              </li>
+              <li className={"actv-c rv in"} style={{ "--i": "1" } as CSSProperties}>
+                <p className={"actv-d"}><b>3</b> mg<small>214 % VRN</small></p>
+                <h3>Vitamina B6</h3>
+                <p>Contribuye al metabolismo energético normal y a disminuir el cansancio y la fatiga.</p>
+              </li>
+              <li className={"actv-c rv in"} style={{ "--i": "2" } as CSSProperties}>
+                <p className={"actv-d"}><b>3,6</b> µg<small>144 % VRN</small></p>
+                <h3>Vitamina B12</h3>
+                <p>Contribuye al metabolismo energético normal y al funcionamiento normal del sistema nervioso.</p>
+              </li>
+              <li className={"actv-c rv in"} style={{ "--i": "0" } as CSSProperties}>
+                <p className={"actv-d"}><b>75</b> mg</p>
+                <h3>Taurina</h3>
+                <p>Un aminoácido que también está en la carne y el pescado.</p>
+              </li>
+              <li className={"actv-c rv in"} style={{ "--i": "1" } as CSSProperties}>
+                <p className={"actv-d"}><b>150</b> mg</p>
+                <h3>Enzimas digestivas</h3>
+                <p>proteasa 37,5 mg · amilasa 30 mg · bromelina 22,5 mg · lipasa 15 mg · lactasa 15 mg · celulasa 15 mg · papaína 15 mg.</p>
+              </li>
+            </ul>
+          </section>
+          <ImportedSectionTresOsitosalDA />
+          <section className={"sec"} aria-labelledby="h-detras">
+            <div className={"head rv in"}>
+              <div>
+                <p className={"eyebrow"}>Quién hay detrás</p>
+                <h2 id="h-detras">Cómo y dónde<br /><span className={"grad"}>se fabrica.</span></h2>
+              </div>
+              <p>Las fórmulas se desarrollan en España. Se fabrican bajo estándares GMP. Y antes de llegar a tus manos, cada lote pasa por un laboratorio externo independiente.</p>
+            </div>
+            <div className={"who"}>
+              <figure className={"who-pic rv in"}>
+                <video className={"who-vid"} muted loop playsInline preload="auto" poster="/site-assets/90bfe0febcd379b5.webp" width="1280" height="720" aria-label="Línea de fabricación de las gominolas de Gumpro">
+                  <source data-src="https://gumpro.es/themes/gumpro-2027/assets/img/v/fabrica.mp4?v=20261210vid" type="video/mp4" src="/site-assets/df38fe5b6fc40b0d.mp4" />
+                </video>
+              </figure>
+              <ul className={"certs"}>
+                <li className={"cert rv in"}>
+                  <img src="/site-assets/1e6a24b3d882d155.png" width="96" height="96" loading="lazy" alt="" />
+                  <h3>GMP</h3>
+                  <p>Buenas prácticas de fabricación.</p>
+                </li>
+                <li className={"cert rv in"} style={{ "--i": "1" } as CSSProperties}>
+                  <img src="/site-assets/cf1f8a69ca434b1a.png" width="96" height="96" loading="lazy" alt="" />
+                  <h3>HACCP</h3>
+                  <p>Control de puntos críticos.</p>
+                </li>
+                <li className={"cert rv in"} style={{ "--i": "2" } as CSSProperties}>
+                  <img src="/site-assets/1f440bb84471d757.png" width="96" height="96" loading="lazy" alt="" />
+                  <h3>ISO 22000</h3>
+                  <p>Seguridad alimentaria.</p>
+                </li>
+                <li className={"cert rv in"} style={{ "--i": "3" } as CSSProperties}>
+                  <img src="/site-assets/427648a1d62e0b59.png" width="96" height="96" loading="lazy" alt="" />
+                  <h3>Halal</h3>
+                  <p>Fórmulas conformes.</p>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <ImportedSectionLoQueTePreguntasantes />
+          <section className={"cta rv in"} aria-labelledby="h-cierre"><img className={"bear c1"} src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" alt="" /><img className={"bear c2"} src="/site-assets/858284d1cfe99e84.webp" width="340" height="400" loading="lazy" alt="" /><img className={"bear c3"} src="/site-assets/de5e28e022fa3b39.webp" width="340" height="400" loading="lazy" alt="" /><h2 id="h-cierre">Cuidarse no debería saber a medicina.</h2><p>Tres ositos al día, con sabor a lima-limón.</p><button type="button" className={"btn white js-notify-trigger"}>Avísame cuando vuelva</button>  <p className={"fine"}>30 días para probarlo. Si no te convence, te devolvemos el dinero.</p></section>
+          <div className={"sbar"} id="stickyBar" aria-hidden="true">
+            <img src="/site-assets/e95d0d457c5805ea.jpg" width="98" height="98" loading="lazy" alt="" />
+            <p className={"sbar-t"}>
+              <b>Creatina monohidrato</b>
+              <span className={"pdp-sticky-bar-variant"}>Sin existencias</span>
+            </p>
+            <button className={"btn buy pdp-sticky-bar-cta js-notify-trigger"} type="button" id="stickyBarCta" tabIndex={-1}>Avísame</button>
+          </div>
+          <dialog className={"lb"} id="lb" aria-label="Imagen ampliada"><div className={"lb-stage"} id="lb-stage" /><p className={"lb-cap"}><span id="lb-t" /><span id="lb-n" /></p><button type="button" className={"lb-x"} id="lb-x" aria-label="Cerrar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg></button><button type="button" className={"gal-nav lb-prev"} id="lb-prev" aria-label="Imagen anterior"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 4l-6 6 6 6" /></svg></button><button type="button" className={"gal-nav lb-next"} id="lb-next" aria-label="Imagen siguiente"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 4l6 6-6 6" /></svg></button></dialog>
+        </div>
+      </main>
+      <div id="footer">
+        <ImportedFooter />
+        <div className={"notify-modal-backdrop"} id="notifyBackdrop" role="dialog" aria-modal="true" aria-labelledby="notifyModalTitle" hidden>
+          <div className={"notify-modal"}>
+            <button type="button" className={"notify-modal-close"} id="notifyClose" aria-label="Cerrar">×</button>
+            <div className={"notify-modal-content"} id="notifyModalContent">
+              <h3 className={"notify-modal-title"} id="notifyModalTitle">Te avisamos en cuanto vuelva.</h3>
+              <p className={"notify-modal-product"} id="notifyProductName" />
+              <p className={"notify-modal-desc"}>Déjanos tu email y te escribimos una sola vez, el día que vuelva a haber stock. No te suscribe a nada.</p>
+              <form className={"notify-modal-form"} id="notifyForm" method="post" noValidate><input type="hidden" name="id_product" id="notifyIdProduct" defaultValue="" /><input type="hidden" name="id_product_attribute" id="notifyIdProductAttribute" defaultValue="0" /><input type="email" name="customer_email" id="notifyEmail" placeholder="Tu email" autoComplete="email" aria-label="Tu dirección de email" required /><label className={"notify-modal-gdpr"}>{"\n            "}<input type="checkbox" id="notifyGdpr" required />{"\n            "}<span>He leído y acepto la <a href="/politica-privacidad-3" rel="noopener" target="_blank">Política de Privacidad</a>.</span>{"\n          "}</label><button type="submit" className={"notify-modal-submit"}>Avísame por email</button><p className={"notify-modal-msg"} id="notifyMsg" role="status" aria-live="polite" /></form>
+            </div>
+            <div className={"notify-modal-success"} id="notifyModalSuccess" hidden>
+              <svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <h3>¡Anotado!</h3>
+              <p id="notifySuccessMsg">Te avisaremos en cuanto repongamos stock.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="gumpro-cmp" className={"gumpro-cmp"} data-state="banner" aria-hidden="false" role="dialog" aria-labelledby="gumpro-cmp-title">
+        <div className={"gumpro-cmp__banner"} role="region" aria-label="Aviso de cookies">
+          <div className={"gumpro-cmp__inner"}>
+            <div className={"gumpro-cmp__text"}>
+              <h2 id="gumpro-cmp-title" className={"gumpro-cmp__title"}>Cuidamos tu privacidad</h2>
+              <p className={"gumpro-cmp__desc"}>
+                Usamos cookies propias y de terceros para mejorar tu experiencia, analizar tráfico y mostrar publicidad relevante. Puedes aceptar todas, rechazarlas o personalizar tu elección. Más info en nuestra <a className={"gumpro-cmp__link"} href="/politica-cookies-4">Política de cookies</a> y <a className={"gumpro-cmp__link"} href="/politica-privacidad-3">Política de privacidad</a>.
+              </p>
+            </div>
+            <div className={"gumpro-cmp__actions"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"}>Preferencias</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--secondary"}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"}>Aceptar todo</button></div>
+          </div>
+        </div>
+        <div className={"gumpro-cmp__modal"} role="dialog" aria-labelledby="gumpro-cmp-modal-title" aria-modal="true">
+          <div className={"gumpro-cmp__modal-backdrop"} aria-hidden="true" />
+          <div className={"gumpro-cmp__modal-dialog"}>
+            <header className={"gumpro-cmp__modal-header"}>
+              <h2 id="gumpro-cmp-modal-title" className={"gumpro-cmp__modal-title"}>Preferencias de cookies</h2>
+              <button type="button" className={"gumpro-cmp__modal-close"} aria-label="Cerrar">×</button>
+            </header>
+            <div className={"gumpro-cmp__modal-body"}>
+              <p className={"gumpro-cmp__modal-intro"}>Elige qué tipos de cookies quieres activar. Tu decisión queda guardada 12 meses y puedes cambiarla cuando quieras desde el pie de página.</p>
+              <div className={"gumpro-cmp__category"}>
+                <div className={"gumpro-cmp__category-head"}>
+                  <div>
+                    <h3 className={"gumpro-cmp__category-name"}>Esenciales</h3>
+                    <p className={"gumpro-cmp__category-desc"}>Necesarias para el funcionamiento de la web (carrito, sesión, seguridad). No se pueden desactivar.</p>
+                  </div>
+                  <span className={"gumpro-cmp__badge gumpro-cmp__badge--locked"}>Siempre activas</span>
+                </div>
+              </div>
+              <div className={"gumpro-cmp__category"}>
+                <div className={"gumpro-cmp__category-head"}>
+                  <div>
+                    <h3 className={"gumpro-cmp__category-name"}>Analítica</h3>
+                    <p className={"gumpro-cmp__category-desc"}>Nos ayudan a entender cómo se usa la web y a mejorarla (páginas vistas, navegación, errores, tiempo en sitio).</p>
+                  </div>
+                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
+                </div>
+              </div>
+              <div className={"gumpro-cmp__category"}>
+                <div className={"gumpro-cmp__category-head"}>
+                  <div>
+                    <h3 className={"gumpro-cmp__category-name"}>Marketing y publicidad</h3>
+                    <p className={"gumpro-cmp__category-desc"}>Permiten medir campañas publicitarias y mostrarte anuncios relevantes en otras webs (Google, Meta, TikTok).</p>
+                  </div>
+                  <label className={"gumpro-cmp__toggle"}>{"\n              "}<input type="checkbox" />{"\n              "}<span className={"gumpro-cmp__toggle-track"} />{"\n            "}</label>
+                </div>
+              </div>
+            </div>
+            <footer className={"gumpro-cmp__modal-footer"}><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--ghost"}>Rechazar todo</button><button type="button" className={"gumpro-cmp__btn gumpro-cmp__btn--primary"}>Guardar preferencias</button></footer>
+          </div>
+        </div>
+      </div>
+      <a aria-label="Escríbenos por WhatsApp (se abre en otra pestaña)" className={"gp-wa is-oculto"} href="https://wa.me/34623212312?text=Hola.%20Tengo%20una%20duda%20sobre%20Creatina%20monohidrato%3A%20" id="gp-wa" rel="noopener" style={{ "--gp-wa-sube": "0px" } as CSSProperties} target="_blank">{"\n    "}<span className={"gp-wa__btn"}><svg viewBox="0 0 24 24" aria-hidden="true" {...({ focusable: "false" } as any)}><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z" /></svg></span>{"\n    "}<span className={"gp-wa__label"} aria-hidden="true"><b>¿Dudas? Escríbenos</b><span>por WhatsApp · L–V, 9–18 h</span></span>{"\n  "}</a>
+      <div />
+      <div id="navOverlay" className={"navbar-overlay"} aria-hidden="true" />
+      <ul className={"ui-autocomplete ui-front ui-menu ui-widget ui-widget-content ui-corner-all searchbar-autocomplete"} id="ui-id-1" tabIndex={0} style={{ display: "none" }} />
+    </>
+  );
+}
+
+function ImportedNav() {
+  return (
+    <nav className={"navbar"} id="navbar" data-site-import-scroll-header={"{\"desktop\":{\"added\":[\"scrolled\"],\"removed\":[],\"threshold\":648},\"mobile\":{\"added\":[\"scrolled\"],\"removed\":[],\"threshold\":633}}"}>
+      <a className={"navbar-logo"} href="/">
+        <img src="/site-assets/99b6f324971da01f-256eb0f5112da5c4e6a434e67a1b4142.png" alt="GUMPRO NUTRITION SL" width="140" height="30" decoding="async" />
+      </a>
+      <div className={"navbar-menu"} id="navLinks">
+        <ul className={"navbar-links"} id="navLinksUl">
+          <li className={"link"}>
+            <a href="/">
+                Inicio                      </a>
+          </li>
+          <li className={"category has-dropdown"}>
+            <a aria-expanded="false" aria-haspopup="true" href="/3-productos">
+                Productos                          <svg className={"navbar-caret"} width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">{"\n                "}<path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />{"\n              "}</svg>{"\n                      "}</a>
+            <ul className={"navbar-submenu"}>
+              <li className={"category"}>
+                <a href="/4-cabello-piel-y-unas">
+                Cabello, piel y uñas                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/5-antiedad">
+                Antiedad                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/6-energia">
+                Energía                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/7-metabolismo">
+                Metabolismo                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/8-descanso-y-relajacion">
+                Descanso y relajación                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/9-multivitaminas">
+                Multivitaminas                      </a>
+              </li>
+              <li className={"category"}>
+                <a href="/10-para-ninos">
+                Para niños                      </a>
+              </li>
+            </ul>
+          </li>
+          <li className={"cms-category has-dropdown"}>
+            <a aria-expanded="false" aria-haspopup="true" href="#">
+                Nuestro mundo                          <svg className={"navbar-caret"} width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">{"\n                "}<path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />{"\n              "}</svg>{"\n                      "}</a>
+            <ul className={"navbar-submenu"}>
+              <li className={"cms-page"}>
+                <a href="/nuestra-historia-7">
+                Nuestra historia                      </a>
+              </li>
+              <li className={"cms-page"}>
+                <a href="/por-que-gominolas-8">
+                Por qué gominolas · Más eficaces que cápsulas                      </a>
+              </li>
+              <li className={"cms-page"}>
+                <a href="/id-y-calidad-9">
+                I+D y calidad farmacéutica de nuestras gominolas                      </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <div id="search_widget" className={"search-widgets"}>
+          <form method="get"><input type="hidden" name="controller" defaultValue="search" /><i aria-hidden="true" className={"material-icons search"}>search</i><span role="status" aria-live="polite" className={"ui-helper-hidden-accessible"} /><input type="text" name="s" defaultValue="" placeholder="Búsqueda en catálogo" aria-label="Buscar" className={"ui-autocomplete-input"} autoComplete="off" /><i aria-hidden="true" className={"material-icons clear"} data-site-import-responsive="592">clear</i></form>
+        </div>
+      </div>
+      <div className={"navbar-actions"}><a aria-label="Iniciar sesión" className={"navbar-account"} href="/iniciar-sesion?back=https://gumpro.es/energia/creatina-gummies-fuerza-rendimiento-5" rel="nofollow" title="Iniciar sesión">{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<circle cx="12" cy="7" r="4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n"}</a><button id="cartToggle" className={"navbar-cart"} type="button" aria-label="Abrir carrito (0 productos)">{"\n  "}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">{"\n    "}<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n    "}<line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />{"\n    "}<path d="M16 10a4 4 0 0 1-8 0" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />{"\n  "}</svg>{"\n  "}</button></div>
+      <button className={"navbar-toggle"} id="navToggle" aria-label="Menú">
+        <span />
+        <span />
+        <span />
+      </button>
+    </nav>
+  );
+}
+
+function ImportedSectionCreatinaEnGominolasQue() {
+  return (
+    <section className={"pdp"} id="producto" aria-labelledby="h-prod">
+      <div className={"gal zoom"} id="gal" style={{ "--gal1": "#FCF4DA", "--gal2": "#FEFCF4" } as CSSProperties}>
+        <div className={"gal-main"}><ul className={"gal-track"} id="gal-track" tabIndex={-1} aria-label="Imágenes de Creatina"><li className={"gal-s gal-hero"} id="g0" data-t="Gumpro Creatine 4500 mg: frasco de 90 gominolas de creatina monohidrato sabor lima-limón"><picture><source srcSet="/site-assets/fea852974b74753f.webp" type="image/webp" /><img className={"hz"} src="/site-assets/2a70af0bbaf12d17.jpg" width="800" height="800" fetchPriority="high" alt="Gumpro Creatine 4500 mg: frasco de 90 gominolas de creatina monohidrato sabor lima-limón" /></picture><button type="button" className={"gal-z"} aria-label="Ampliar imagen 1"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></button></li><li className={"gal-s cover"} id="g1" data-t="Gominola Gumpro de Creatina: osito con 4500 mg de creatina"><picture><source srcSet="/site-assets/d394bc02d3d85885.webp" type="image/webp" /><img className={"hz"} src="/site-assets/0a28301ebb2143a1.jpg" width="800" height="800" loading="lazy" alt="Gominola Gumpro de Creatina: osito con 4500 mg de creatina" /></picture><button type="button" className={"gal-z"} aria-label="Ampliar imagen 2"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></button></li><li className={"gal-s cover"} id="g2" data-t="Gominola Gumpro de Creatina 4500 mg de creatina monohidrato"><picture><source srcSet="/site-assets/efcb812e1fcbdea4.webp" type="image/webp" /><img className={"hz"} src="/site-assets/d1ad2274c866d1ca.jpg" width="800" height="800" loading="lazy" alt="Gominola Gumpro de Creatina 4500 mg de creatina monohidrato" /></picture><button type="button" className={"gal-z"} aria-label="Ampliar imagen 3"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></button></li><li className={"gal-s cover"} id="g3" data-t="Gominola Gumpro de Creatina: osito con creatina, taurina, complejo enzimático y vitaminas B6 y B12"><picture><source srcSet="/site-assets/56cfb9324ca9f89d.webp" type="image/webp" /><img className={"hz"} src="/site-assets/693ad36613d385ae.jpg" width="800" height="800" loading="lazy" alt="Gominola Gumpro de Creatina: osito con creatina, taurina, complejo enzimático y vitaminas B6 y B12" /></picture><button type="button" className={"gal-z"} aria-label="Ampliar imagen 4"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></button></li></ul><button type="button" className={"gal-nav gal-prev"} aria-label="Imagen anterior" disabled><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 4l-6 6 6 6" /></svg></button><button type="button" className={"gal-nav gal-next"} aria-label="Imagen siguiente"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M8 4l6 6-6 6" /></svg></button><p className={"gal-count"} aria-hidden="true"><span id="gal-i">1</span> / 4</p></div>
+        <ul className={"gal-thumbs"} id="gal-thumbs">
+          <li>
+            <button type="button" className={"gal-t on"} data-i="0" aria-label="Ver imagen 1" aria-current="true">
+              <img src="/site-assets/e95d0d457c5805ea.jpg" width="98" height="98" loading="lazy" alt="" />
+            </button>
+          </li>
+          <li>
+            <button type="button" className={"gal-t"} data-i="1" aria-label="Ver imagen 2">
+              <img src="/site-assets/b24a1ccac51e0574.jpg" width="98" height="98" loading="lazy" alt="" />
+            </button>
+          </li>
+          <li>
+            <button type="button" className={"gal-t"} data-i="2" aria-label="Ver imagen 3">
+              <img src="/site-assets/6769faa9843d1387.jpg" width="98" height="98" loading="lazy" alt="" />
+            </button>
+          </li>
+          <li>
+            <button type="button" className={"gal-t"} data-i="3" aria-label="Ver imagen 4">
+              <img src="/site-assets/d062bb99d2c9b71f.jpg" width="98" height="98" loading="lazy" alt="" />
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div className={"buy-col"} style={{ "--bh": "1078px" } as CSSProperties} data-site-import-responsive="81">
+        <nav className={"crumb"} aria-label="Estás en">
+          <a href="/">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <a href="/3-productos">Fórmulas</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Creatina</span>
+        </nav>
+        <p className={"eyebrow"}>Creatina · Ejercicio intenso</p>
+        <h1 id="h-prod">Creatina en gominolas <span className={"grad"}>que sí te tomas.</span></h1>
+        <p className={"lead"}>4.500 mg de creatina monohidrato por toma, con vitaminas B6 y B12, en tres ositos con sabor a lima-limón. Sin polvos ni shaker.</p>
+        <form method="post" id="add-to-cart-or-refresh" className={"add-to-cart-or-refresh buybox"}><input type="hidden" name="token" defaultValue="6ddfb216259bb688c3dea074b82006ec" /><input type="hidden" name="id_product" defaultValue="5" id="product_page_product_id" /><input type="hidden" name="id_customization" defaultValue="0" id="product_customization_id" className={"js-product-customization-id"} /><div className={"input-group bootstrap-touchspin"}><span className={"input-group-addon bootstrap-touchspin-prefix"} style={{ display: "none" }} /><input type="hidden" name="qty" id="quantity_wanted" defaultValue="1" className={"form-control"} style={{ display: "block" }} /><span className={"input-group-addon bootstrap-touchspin-postfix"} style={{ display: "none" }} /><span className={"input-group-btn-vertical"}><button className={"btn btn-touchspin js-touchspin bootstrap-touchspin-up"} type="button"><i className={"material-icons touchspin-up"} /></button><button className={"btn btn-touchspin js-touchspin bootstrap-touchspin-down"} type="button"><i className={"material-icons touchspin-down"} /></button></span></div><div className={"pdp-native-variants"} style={{ display: "none" }} aria-hidden="true"><input type="radio" className={"js-native-group-radio"} name="group[1]" defaultValue="1" defaultChecked /><input type="radio" className={"js-native-group-radio"} name="group[1]" defaultValue="2" /><input type="radio" className={"js-native-group-radio"} name="group[1]" defaultValue="3" /><input type="radio" className={"js-native-group-radio"} name="group[1]" defaultValue="4" /></div><div className={"gp-buy pdp-purchase-cards"}><fieldset className={"opts"}><legend>Cómo lo quieres</legend><label className={"opt pdp-card pdp-card--single is-selected"}>{"\n          "}<input type="radio" name="purchase_type" defaultValue="single" className={"pdp-card-input"} defaultChecked />{"\n          "}<span className={"opt-in"}><b className={"pdp-card-title"}>Compra única</b><small>1, 2 o 3 frascos. Cuantos más, más barato.</small></span>{"\n                      "}<span className={"opt-p pdp-card-price"}><b>28,49 €</b>/frasco<small className={"opt-from"}>Pack: desde 25,64 €/frasco</small><span className={"pdp-card-price-value"} hidden>28,49 €</span></span>{"\n                  "}</label><label className={"opt pdp-card pdp-card--subscribe"}>{"\n          "}<input type="radio" name="purchase_type" defaultValue="subscribe" className={"pdp-card-input"} />{"\n          "}<span className={"opt-in"}><b className={"pdp-card-title"}>Suscripción <em className={"pdp-discount-badge"}>−10 %</em></b><small>Te llega solo. La cancelas cuando quieras.</small></span>{"\n                      "}<span className={"opt-p pdp-card-price"}><span className={"pdp-card-price-row"}><strong>25,64 €</strong></span>/frasco</span>{"\n                  "}</label></fieldset><fieldset id="volume-packs-ui" className={"packs pdp-volume-packs"} aria-hidden="false"><legend>Cuántos frascos</legend><label className={"pack pdp-volume-pack is-active"} data-qty="1">{"\n          "}<input type="radio" name="volume_pack" defaultValue="1" className={"pdp-volume-pack-input"} defaultChecked />{"\n          "}<span className={"pack-in"}><b className={"pdp-volume-pack-qty"}>1 frasco</b><small>Un mes, para probarlo</small></span>{"\n          "}<span className={"pack-p"}><b className={"pdp-volume-pack-final"}>28,49 €</b></span>{"\n        "}</label><label className={"pack pdp-volume-pack"}>{"\n          "}<input type="radio" name="volume_pack" defaultValue="2" className={"pdp-volume-pack-input"} />{"\n          "}<span className={"pack-in"}><b className={"pdp-volume-pack-qty"}>2 frascos</b>{" "}<em className={"pack-off"}>−5 %</em><small>Dos meses<span className={"pack-dot"} aria-hidden="true"> · </span><span className={"pdp-volume-pack-save"}>Ahorras 2,85 €</span></small></span>{"\n          "}<span className={"pack-p"}><s className={"pdp-volume-pack-crossed"}>56,98 €</s><b className={"pdp-volume-pack-final"}>54,13 €</b><small>27,07 €/frasco</small></span>{"\n        "}</label><label className={"pack pdp-volume-pack pdp-volume-pack--featured"}>{"\n            "}<span className={"pack-tab"}>Mejor precio</span>{"\n            "}<input type="radio" name="volume_pack" defaultValue="3" className={"pdp-volume-pack-input"} />{"\n            "}<span className={"pack-in"}><b className={"pdp-volume-pack-qty"}>3 frascos</b>{" "}<em className={"pack-off"}>−10 %</em><small>Tres meses<span className={"pack-dot"} aria-hidden="true"> · </span><span className={"pdp-volume-pack-save"}>Ahorras 8,55 €</span></small></span>{"\n            "}<span className={"pack-p"}><s className={"pdp-volume-pack-crossed"}>85,47 €</s><b className={"pdp-volume-pack-final"}>76,92 €</b><small>25,64 €/frasco</small></span>{"\n          "}</label></fieldset><fieldset className={"freq"} id="pdpFrequencySelector"><legend>Cada cuánto te llega</legend><div className={"freq-row"}><label><input type="radio" name="gp_freq" defaultValue="2" defaultChecked /><span>Cada mes</span></label><label><input type="radio" name="gp_freq" defaultValue="3" /><span>Cada 2 meses</span></label><label><input type="radio" name="gp_freq" defaultValue="4" /><span>Cada 3 meses</span></label></div><div className={"bb-custom-select-container bb-customSelect"}><span className={"bb-custom-select-opener"} role="combobox" aria-autocomplete="list" aria-expanded="false" aria-owns="bb-customSelect-uCqha-panel" aria-activedescendant="bb-customSelect-uCqha-selectedOption" tabIndex={0}><span>Suscripción: Cada mes</span></span><select id="subscriptionFrequency" className={"pdp-frequency-select gumpro-fake-freq"} hidden tabIndex={-1} aria-hidden="true" defaultValue="2">{"\n                      "}<option value="2">Suscripción: Cada mes</option>{"\n                      "}<option value="3">Suscripción: Cada 2 meses</option>{"\n                      "}<option value="4">Suscripción: Cada 3 meses</option>{"\n                  "}</select><div id="bb-customSelect-uCqha-panel" className={"bb-custom-select-panel"} role="listbox"><div className={"bb-custom-select-option bb-is-selected bb-has-focus"} role="option" id="bb-customSelect-uCqha-selectedOption">Suscripción: Cada mes</div><div className={"bb-custom-select-option"} role="option">Suscripción: Cada 2 meses</div><div className={"bb-custom-select-option"} role="option">Suscripción: Cada 3 meses</div></div></div><p className={"freq-note"}>Ahorras 2,85 € en cada frasco. Sin permanencia: la pausas o la cancelas desde tu cuenta, sin llamadas.</p></fieldset></div><div className={"product-prices js-product-prices"}><div className={"product-price h5 "}><div className={"current-price"}><span className={"current-price-value"} {...({ content: "28.49" } as any)}>
+                                          28,49 €
+                          </span></div></div><div className={"tax-shipping-delivery-label"}>
+                  Impuestos incluidos
+                
+          
+                                              </div></div><div className={"oos"}><p className={"oos-t"}><b>Ahora mismo, sin existencias.</b> Te escribimos en cuanto vuelva, una sola vez.</p><button type="button" className={"btn buy big pdp-cta js-notify-trigger"} aria-label="Avísame cuando Creatina monohidrato esté disponible">Avísame cuando vuelva</button></div><ul className={"trust"}><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7" /><circle cx="7.5" cy="17.5" r="1.8" /><circle cx="17.5" cy="17.5" r="1.8" /></svg><span><b>Envío gratis</b> en 24 h</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2" /><path d="M4 4v4h4" /></svg><span><b>30 días</b> para probarlo</span></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg><span><b>Pago seguro</b></span></li></ul></form>
+        <ul className={"facts3"}>
+          <li><b>90</b>ositos · 30 días</li>
+          <li><b>3</b>al día</li>
+          <li><b>4,5 g</b>de creatina</li>
+          <li className={"fl"}><b>Lima-limón</b>sabor</li>
+        </ul>
+        <p className={"fine age"}>Complemento alimenticio para adultos. Mantener fuera del alcance de los niños.</p>
+      </div>
+    </section>
+  );
+}
+
+function ImportedSectionCreatinaMonohidratoenOsitos() {
+  return (
+    <section className={"sec story"} id="formula" aria-labelledby="h-formula" style={{ "--fbg": "#26221A", "--soft": "#F6DD8C" } as CSSProperties}>
+      <div className={"story-in"}>
+        <p className={"eyebrow"}>Lo que hay dentro</p>
+        <h2 id="h-formula">Creatina monohidrato<br /><span className={"soft"}>en ositos.</span></h2>
+        <div className={"story-grid"}>
+          <div className={"fb-col"}>
+            <div className={"fillbear"} id="f-bear" aria-hidden="true"><img className={"fb-ghost"} src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" alt="" /><img className={"fb-line"} src="/site-assets/2571179134e816bd.webp" width="680" height="800" loading="lazy" alt="" /><div className={"fb-liquid"} style={{ transform: "translateY(calc(0% - 26px))" }}><div className={"fb-in"} style={{ transform: "translateY(calc(0% + 26px))" }}><img src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" alt="" /></div><div className={"fb-band"}><div className={"fb-in"} style={{ transform: "translateY(calc(0% + 26px))" }}><img src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" alt="" /></div></div><i className={"fb-bub b1"} /><i className={"fb-bub b2"} /><i className={"fb-bub b3"} /></div></div>
+            <p className={"fb-dose"}>
+              <b id="f-num">4.500 mg</b>
+              <span>de creatina en tres ositos</span>
+            </p>
+          </div>
+          <div className={"story-copy"}>
+            <p className={"avail"}>Sin letra pequeña</p>
+            <h3>Lo que pone la etiqueta es lo que hay.</h3>
+            <ul className={"claims"}>
+              <li><b>Creatina.</b> Aumenta el rendimiento físico en series sucesivas de ejercicios breves de alta intensidad. El efecto se obtiene con una ingesta diaria de 3 g, en adultos que hacen ejercicio de alta intensidad.</li>
+              <li><b>Vitaminas B6 y B12.</b> Contribuyen al metabolismo energético normal y a disminuir el cansancio y la fatiga.</li>
+            </ul>
+            <p className={"claims-in"}>Suena a texto legal porque lo es. Es lo que la UE permite decir de cada activo, y preferimos eso a prometerte milagros.</p>
+            <ul className={"facts"}>
+              <li><b>90</b>ositos · 30 días</li>
+              <li><b>3</b>al día</li>
+              <li><b>30</b>días para probarlo</li>
+            </ul>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Activo</th>
+                <th scope="col">Por 3 ositos</th>
+                <th scope="col">% VRN</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Creatina monohidrato</th>
+                <td>4.500 mg</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Enzimas digestivas</th>
+                <td>150 mg</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Taurina</th>
+                <td>75 mg</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Extracto de pimienta negra</th>
+                <td>15 mg</td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th scope="row">Vitamina B6</th>
+                <td>3 mg</td>
+                <td>214 %</td>
+              </tr>
+              <tr>
+                <th scope="row">Vitamina B12</th>
+                <td>3,6 µg</td>
+                <td>144 %</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className={"fine"}>VRN: valor de referencia de nutrientes. «—»: sin VRN establecido. Declaraciones de propiedades saludables autorizadas en la UE (Reglamento 432/2012).</p>
+      </div>
+    </section>
+  );
+}
+
+function ImportedSectionTresOsitosalDA() {
+  return (
+    <section className={"sec dark take"} id="tomarlo" aria-labelledby="h-take">
+      <div className={"head rv in"}>
+        <div>
+          <p className={"eyebrow"}>Cómo se toma</p>
+          <h2 id="h-take">Tres ositos<br /><span className={"grad"}>al día.</span></h2>
+        </div>
+        <p>Con o sin comida, a la hora que quieras. Solo un consejo: que sea siempre a la misma, así no se te olvida.</p>
+      </div>
+      <div className={"take-grid"}>
+        <svg className={"\x73r-svg"} width="0" height="0" aria-hidden="true" {...({ focusable: "false" } as any)}>
+          <symbol id="gp2-osito" viewBox="0 0 24 28">
+            <circle cx="6.4" cy="4.3" r="3.1" />
+            <circle cx="17.6" cy="4.3" r="3.1" />
+            <circle cx="12" cy="9.2" r="6.6" />
+            <ellipse cx="12" cy="19.6" rx="7.5" ry="7.6" />
+            <circle cx="4.5" cy="15.6" r="2.7" />
+            <circle cx="19.5" cy="15.6" r="2.7" />
+            <circle cx="7.4" cy="25.2" r="2.8" />
+            <circle cx="16.6" cy="25.2" r="2.8" />
+          </symbol>
+        </svg>
+        <ol className={"steps3"}>
+          <li className={"rv st-pic in"}>
+            <div className={"st-vis"}>
+              <picture>
+                <source type="image/avif" srcSet="/site-assets/585cedf5354900a1.avif 640w, /site-assets/e907ed4791101f90.avif 1100w" sizes="(max-width:720px) 82vw, 31vw" />
+                <img src="/site-assets/330f00691fbd6556.webp" srcSet="/site-assets/330f00691fbd6556.webp 640w, /site-assets/527e13117b976edb.webp 1100w" sizes="(max-width:720px) 82vw, 31vw" width="640" height="854" loading="lazy" decoding="async" alt="Hombre que acaba de entrenar en casa y coge un osito del frasco de Creatina" style={{ objectPosition: "50% 40%" } as CSSProperties} />
+              </picture>
+            </div>
+            <b>1</b>
+            <h3>Déjalo a la vista</h3>
+            <p>En la bolsa del gimnasio o junto a la cafetera, donde lo veas cada día.</p>
+          </li>
+          <li className={"rv st-bears in"} style={{ "--i": "1" } as CSSProperties}>
+            <div className={"st-vis"} aria-hidden="true" style={{ "--glow": "rgba(255,196,64,.26)" } as CSSProperties}>
+              <img src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" decoding="async" alt="" />
+              <img src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" decoding="async" alt="" />
+              <img src="/site-assets/44fcc0744c0fdbc8.webp" width="340" height="400" loading="lazy" decoding="async" alt="" />
+            </div>
+            <b>2</b>
+            <h3>Mastica tres ositos</h3>
+            <p>Saben a lima-limón y no necesitas agua ni shaker.</p>
+          </li>
+          <li className={"rv st-cal in"} style={{ "--i": "2" } as CSSProperties}>
+            <div className={"st-vis"} aria-hidden="true">
+              <span className={"cal"} style={{ "--n": "30" } as CSSProperties}>
+                <svg style={{ "--d": "0" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "1" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "2" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "3" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "4" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "5" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "6" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "7" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "8" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "9" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "10" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "11" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "12" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "13" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "14" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "15" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "16" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "17" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "18" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "19" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "20" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "21" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "22" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "23" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "24" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "25" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "26" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "27" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "28" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+                <svg style={{ "--d": "29" } as CSSProperties}>
+                  <use {...({ href: "#gp2-osito" } as any)} />
+                </svg>
+              </span>
+              <span className={"cal-k"}><b>30</b> días con un frasco</span>
+            </div>
+            <b>3</b>
+            <h3>Hasta mañana</h3>
+            <p>No hay nada que medir. Un frasco trae 90 ositos, así que dura 30 días.</p>
+          </li>
+        </ol>
+      </div>
+      <div className={"warn rv in"}>
+        <h3>Antes de tomarlo</h3>
+        <p>No superar la dosis diaria expresamente recomendada (3 gominolas). Los complementos alimenticios no deben utilizarse como sustitutos de una dieta variada y equilibrada ni de un estilo de vida saludable. Mantener fuera del alcance de los niños más pequeños. No apto para menores de 18 años. No recomendado durante el embarazo ni la lactancia. Si tomas medicación o tienes dudas, consulta a tu médico.</p>
+      </div>
+    </section>
+  );
+}
+
+function ImportedSectionLoQueTePreguntasantes() {
+  return (
+    <section className={"sec faq"} id="dudas" aria-labelledby="h-dudas">
+      <div className={"faq-grid"}>
+        <div className={"faq-side"}>
+          <p className={"eyebrow"}>Sin rodeos</p>
+          <h2 id="h-dudas">Lo que te preguntas<br /><span className={"grad"}>antes de pedirlo.</span></h2>
+          <p className={"faq-lead"}>Respuestas cortas. Si la tuya no está, <a href="/contactenos">escríbenos</a>.</p>
+          <div className={"faq-card"}>
+            <img className={"hz"} src="/site-assets/75aaeda978993bde.jpg" width="452" height="452" loading="lazy" alt="Frasco de Creatina" />
+            <div>
+              <b>30 días para probarlo</b>
+              <span>Si no te convence, te devolvemos el dinero. También con el frasco abierto.</span>
+              <button type="button" className={"btn buy sm js-notify-trigger"}>Avísame cuando vuelva</button>
+            </div>
+          </div>
+        </div>
+        <div className={"faq-list"}>
+          <details open {...({ name: "faq" } as any)}>
+            <summary>¿Cuántos tengo que tomar?</summary>
+            <p>Tres ositos al día, sin agua y a la hora que quieras. Un frasco trae 90, así que dura 30 días.</p>
+          </details>
+          <details {...({ name: "faq" } as any)}>
+            <summary>¿Cuánta creatina lleva?</summary>
+            <p>4.500 mg de creatina monohidrato por toma, 1.500 mg en cada osito.</p>
+          </details>
+          <details {...({ name: "faq" } as any)}>
+            <summary>¿Para qué sirve la creatina?</summary>
+            <p>La creatina aumenta el rendimiento físico en series sucesivas de ejercicios breves de alta intensidad. El efecto se obtiene con una ingesta diaria de 3 g, en adultos que hacen ejercicio de alta intensidad.</p>
+          </details>
+          <details {...({ name: "faq" } as any)}>
+            <summary>¿Lleva azúcar?</summary>
+            <p>Sí. Lleva azúcar de caña y jarabe de tapioca, como dice la etiqueta. No es un producto sin azúcar.</p>
+          </details>
+          <details {...({ name: "faq" } as any)}>
+            <summary>¿Puedo tomarlo embarazada o dando el pecho?</summary>
+            <p>No está recomendado durante el embarazo ni la lactancia. Si tomas medicación, consulta antes a tu médico.</p>
+          </details>
+          <details {...({ name: "faq" } as any)}>
+            <summary>¿Y si no me convence?</summary>
+            <p>Tienes 30 días para probarlo. Si no te convence, te devolvemos el dinero, también con el frasco abierto.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function ImportedFooter() {
+  return (
+    <footer className={"footer"} id="footer">
+      <div className={"footer-top"}>
+        <div className={"footer-newsletter"} id="blockEmailSubscription_displayFooterBefore">
+          <h3>Únete a los que ya se cuidan diferente.</h3>
+          <p>Novedades, fórmulas nuevas y cero spam. Solo lo que importa.</p>
+          <form className={"newsletter-form"} method="post"><input type="email" name="email" defaultValue="" placeholder="Tu dirección de email" required aria-label="Email para newsletter" /><button type="submit" name="submitNewsletter">Suscribirme</button><input type="hidden" name="blockHookName" defaultValue="displayFooterBefore" /><input type="hidden" name="action" defaultValue="0" /></form>
+        </div>
+        <div className={"\x70s-social-follow"}>
+          <h4>Síguenos</h4>
+          <ul />
+        </div>
+        <div className={"footer-hashtag"}>
+          <div className={"footer-seal"}>
+            <img src="/site-assets/41ecf2bc019c474d-ffafff6536c8992b5471e86e6bb29615.png" alt="GUMPRO NUTRITION SL" width="56" height="56" loading="lazy" />
+          </div>
+          <p className={"footer-hashtag-text"}>Para ti, #gumpro</p>
+        </div>
+      </div>
+      <div className={"footer-columns"}>
+        <div className={"footer-col"}>
+          <h4 className={"footer-col-toggle"}>
+            TIENDA
+            <svg className={"footer-col-arrow"} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></h4>
+          <ul className={"footer-col-list"}>
+            <li>
+              <a href="/cabello-piel-y-unas/collagen-vitaminas-para-cabello-piel-y-unas-1">Colágeno</a>
+            </li>
+            <li>
+              <a href="/descanso-y-relajacion/triple-magnesio-gummies-descanso-energia-2">Triple Magnesio</a>
+            </li>
+            <li>
+              <a href="/metabolismo/omega-3-gummies-corazon-cerebro-3">Omega 3</a>
+            </li>
+            <li>
+              <a href="#">Creatina</a>
+            </li>
+            <li>
+              <a href="/antiedad/gvision-gominolas-areds-luteina-zinc-6">G-Vision</a>
+            </li>
+            <li>
+              <a href="/3-productos">Ver todos</a>
+            </li>
+          </ul>
+        </div>
+        <div className={"footer-col"}>
+          <h4 className={"footer-col-toggle"}>
+            SOBRE GUMPRO
+            <svg className={"footer-col-arrow"} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></h4>
+          <ul className={"footer-col-list"}>
+            <li>
+              <a href="/nuestra-historia-7">Nuestra historia</a>
+            </li>
+            <li>
+              <a href="/id-y-calidad-9">Nuestra fórmula</a>
+            </li>
+            <li>
+              <a href="/blog">Blog</a>
+            </li>
+          </ul>
+        </div>
+        <div className={"footer-col"}>
+          <h4 className={"footer-col-toggle"}>
+            AYUDA
+            <svg className={"footer-col-arrow"} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></h4>
+          <ul className={"footer-col-list"}>
+            <li>
+              <a href="/mi-cuenta">Tu cuenta</a>
+            </li>
+            <li>
+              <a href="/envios-y-devoluciones-1">Envíos y devoluciones</a>
+            </li>
+            <li>
+              <a href="/derecho-desistimiento-5">Derecho de desistimiento</a>
+            </li>
+            <li>
+              <a href="/politica-de-suscripciones-6">Suscripciones</a>
+            </li>
+            <li>
+              <a href="/contactenos">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div className={"footer-social"}><a aria-label="Instagram" href="https://instagram.com/gumpro" rel="noopener noreferrer" target="_blank">{"\n      "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><circle cx="12" cy="12" r="5" /><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" /></svg>{"\n    "}</a><a aria-label="TikTok" href="https://tiktok.com/@gumpro" rel="noopener noreferrer" target="_blank">{"\n      "}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg>{"\n    "}</a><a aria-label="Pinterest" href="https://pinterest.com/gumpro" rel="noopener noreferrer" target="_blank">{"\n      "}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.425 1.808-2.425.853 0 1.265.64 1.265 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .859.331 1.781.745 2.282a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.222-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.527-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z" /></svg>{"\n    "}</a><a aria-label="YouTube" href="https://youtube.com/@gumpro" rel="noopener noreferrer" target="_blank">{"\n      "}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.6C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" /><polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="#3B233D" /></svg>{"\n    "}</a></div>
+      <div className={"footer-legal"}>
+        <p className={"footer-legal-text"}>
+          © 2026, GUMPRO NUTRITION SL ·
+          <a href="/politica-privacidad-3">Política de privacidad</a> ·
+          <a href="/aviso-legal-2">Aviso legal</a> ·
+          <a href="/politica-cookies-4">Política de cookies</a> ·
+          <a href="/envios-y-devoluciones-1">Envíos y devoluciones</a></p>
+        <div className={"footer-payments"}><span>Visa</span><span>Mastercard</span><span>Bizum</span></div>
+      </div>
+    </footer>
+  );
+}
+
+
+function useImportedLayout() {
+  useEffect(() => {
+    const scrollingAreas = Array.from(document.querySelectorAll<HTMLElement>("[data-site-import-scroll-root]"));
+    const scrollTop = () =>
+      scrollingAreas.find(
+        (node) =>
+          node.clientHeight > 0 &&
+          node.scrollHeight > node.clientHeight &&
+          /^(auto|scroll)$/.test(getComputedStyle(node).overflowY),
+      )?.scrollTop ?? window.scrollY;
+    const scrollHeaders = Array.from(document.querySelectorAll<HTMLElement>("[data-site-import-scroll-header]"))
+      .slice(0, 128)
+      .flatMap((node) => {
+        try {
+          const states = JSON.parse(node.dataset["siteImportScrollHeader"] || "{}");
+          if (!states || typeof states !== "object") return [];
+          for (const key of ["desktop", "mobile"]) {
+            const state = states[key];
+            if (
+              !state ||
+              !Array.isArray(state.added) ||
+              !Array.isArray(state.removed) ||
+              state.added.length + state.removed.length > 32
+            )
+              delete states[key];
+          }
+          return [
+            {
+              node,
+              states,
+              original: new Set(node.classList),
+              originalFill: node.getAttribute("fill"),
+              transform: node.style.getPropertyValue("transform"),
+              priority: node.style.getPropertyPriority("transform"),
+            },
+          ];
+        } catch {
+          return [];
+        }
+      });
+    function syncScrollHeaders(reset = false) {
+      for (const { node, states, original, originalFill, transform, priority } of scrollHeaders) {
+        if (!reset && node.getAttribute("data-import-menu-open") === "true") continue;
+        const state = states[innerWidth < 768 ? "mobile" : "desktop"];
+        if ([states.desktop, states.mobile].some((entry) => entry && Object.hasOwn(entry, "fill"))) {
+          if (originalFill === null) node.removeAttribute("fill");
+          else node.setAttribute("fill", originalFill);
+        }
+        if (states.desktop?.transform || states.mobile?.transform) {
+          if (transform) node.style.setProperty("transform", transform, priority);
+          else node.style.removeProperty("transform");
+        }
+        for (const value of [states.desktop, states.mobile].filter(Boolean) as {
+          added: string[];
+          removed: string[];
+        }[]) {
+          for (const token of [...(value.added || []), ...(value.removed || [])]) {
+            if (typeof token !== "string" || !token || /\s/.test(token)) continue;
+            node.classList.toggle(token, original.has(token));
+          }
+        }
+        if (reset || !state || !Number.isFinite(state.threshold) || scrollTop() < state.threshold) continue;
+        let until = state.until;
+        if (
+          typeof state.untilAnchor === "string" &&
+          /^\d$/.test(state.untilAnchor) &&
+          Number.isFinite(state.untilProgress) &&
+          Math.abs(state.untilProgress) <= 2
+        ) {
+          const anchor = document.querySelector<HTMLElement>(
+            '[data-site-import-header-end="' + state.untilAnchor + '"]',
+          );
+          if (anchor) until = anchor.getBoundingClientRect().top + scrollTop() + innerHeight * state.untilProgress;
+        }
+        if (Number.isFinite(until) && scrollTop() >= until) continue;
+        if (state.fill === null) node.removeAttribute("fill");
+        else if (typeof state.fill === "string" && state.fill.length <= 256 && !/url\(/i.test(state.fill))
+          node.setAttribute("fill", state.fill);
+        if (
+          typeof state.transform === "string" &&
+          state.transform.length <= 128 &&
+          CSS.supports("transform", state.transform)
+        )
+          node.style.setProperty("transform", state.transform, "important");
+        for (const token of state.added || [])
+          if (typeof token === "string" && token && !/\s/.test(token)) node.classList.add(token);
+        for (const token of state.removed || [])
+          if (typeof token === "string" && token && !/\s/.test(token)) node.classList.remove(token);
+      }
+    }
+    const handleScroll = () => {
+      syncScrollHeaders();
+    };
+    function resizeSummaries() {
+      syncScrollHeaders();
+    }
+    const loopingVideos = Array.from(
+      document.querySelectorAll<HTMLVideoElement>("video[loop]:not([autoplay]):not([controls])"),
+    )
+      .filter((video) => video.muted && !video.closest("[data-site-import-carousel-store]"))
+      .slice(0, 32);
+    const videoObserver = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        const video = entry.target as HTMLVideoElement;
+        if (entry.isIntersecting) void video.play().catch(() => {});
+        else video.pause();
+      }
+    });
+    loopingVideos.forEach((video) => videoObserver.observe(video));
+    document.addEventListener("load", handleScroll, true);
+    resizeSummaries();
+    const parallaxFrame = requestAnimationFrame(handleScroll);
+    window.addEventListener("resize", resizeSummaries);
+    document.addEventListener("scroll", handleScroll, { passive: true, capture: true });
+    return () => {
+      videoObserver.disconnect();
+      loopingVideos.forEach((video) => video.pause());
+      cancelAnimationFrame(parallaxFrame);
+      syncScrollHeaders(true);
+      document.removeEventListener("load", handleScroll, true);
+      window.removeEventListener("resize", resizeSummaries);
+      document.removeEventListener("scroll", handleScroll, true);
+    };
+  }, []);
+}
+
+function subscribeMobile(onChange: () => void) {
+  window.addEventListener("resize", onChange);
+  return () => window.removeEventListener("resize", onChange);
+}
