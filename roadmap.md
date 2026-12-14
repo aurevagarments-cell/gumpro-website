@@ -6,3 +6,6 @@
 - Guardar pruebas y resultados de la revisión.
 
 - Preparar tienda independiente; la conexión para pagos, pedidos y cuentas espera la elección de Shopify.
+
+## Cambio de colores
+- Comprobar la nueva paleta en todas las páginas y verificar que medidas, fuentes y animaciones permanecen iguales.
