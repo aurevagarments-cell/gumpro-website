@@ -956,7 +956,7 @@ function Index() {
                 <div className="c-cta__b"><a className="btn white" href="#gama">Ver composición completa</a><a className="btn c-line-w" href="/3-productos">Ver los productos</a></div>
               </section>
               <div id="formulas">
-                <section className="sec story" style={{ "--fbg": "#3B233D", "--soft": "#F2C6DA" } as CSSProperties} id="gama" aria-labelledby="h-gama">
+                <section className="sec story" style={{ "--fbg": "var(--marino)", "--soft": "var(--texto-hielo)" } as CSSProperties} id="gama" aria-labelledby="h-gama">
                   <div className="story-in" data-site-import-carousel-root="0">{carouselContent0}</div>
                 </section>
               </div>
