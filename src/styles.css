@@ -255,7 +255,9 @@ html body .lb-stage img, html body .lb-stage video { max-width: 100%; max-height
   --azul-2: #0AEBFF;
   --naranja-base: #FFA500;
   --naranja-claro: #FFBC3F;
-  --naranja-intenso: #F07A10;
+  --naranja-intenso: #E8780F;
+  --azul-intermedio-1: #06ABFD;
+  --azul-intermedio-2: #15DEFA;
   --naranja-texto: #E46A00;
   --noche: #06143A;
   --marino: #0B1E4B;
@@ -263,21 +265,22 @@ html body .lb-stage img, html body .lb-stage video { max-width: 100%; max-height
   --hielo-claro: #F4FAFF;
   --blanco: #FFFFFF;
   --naranja-titular-fin: #F28A00;
-  --naranja-hover-inicio: #FFB020;
-  --naranja-hover-fin: #F08A10;
-  --etiqueta-calida: #FFF0D6;
-  --etiqueta-calida-texto: #8A4B00;
-  --etiqueta-fria: #E1F1FF;
-  --etiqueta-fria-texto: #0B3F8F;
-  --texto-hielo: #BDE4FF;
-  --grafico-neutro: #C7D8EE;
-  --degradado-azul: linear-gradient(180deg, var(--azul-1), var(--azul-2));
-  --degradado-boton: linear-gradient(135deg, var(--naranja-base), var(--naranja-intenso));
-  --degradado-boton-hover: linear-gradient(135deg, var(--naranja-hover-inicio), var(--naranja-hover-fin));
+  --naranja-hover-inicio: var(--naranja-claro);
+  --naranja-hover-fin: var(--naranja-intenso);
+  --etiqueta-calida: var(--hielo);
+  --etiqueta-calida-texto: var(--noche);
+  --etiqueta-fria: var(--hielo);
+  --etiqueta-fria-texto: var(--noche);
+  --texto-hielo: var(--blanco);
+  --grafico-neutro: var(--hielo);
+  --degradado-azul: linear-gradient(180deg, var(--azul-1) 0%, var(--azul-intermedio-1) 30%, var(--azul-intermedio-2) 60%, var(--azul-2) 100%);
+  --degradado-naranja: radial-gradient(ellipse at 100% 0%, var(--naranja-claro) 0%, color-mix(in srgb, var(--naranja-claro) 0%, transparent) 45%), radial-gradient(ellipse at 0% 100%, var(--naranja-claro) 0%, color-mix(in srgb, var(--naranja-claro) 0%, transparent) 45%), radial-gradient(ellipse at 100% 100%, var(--naranja-intenso) 0%, color-mix(in srgb, var(--naranja-intenso) 0%, transparent) 50%);
+  --degradado-boton: var(--degradado-naranja), linear-gradient(var(--naranja-base), var(--naranja-base));
+  --degradado-boton-hover: var(--degradado-boton);
   --degradado-texto-claro: linear-gradient(90deg, var(--naranja-texto), var(--naranja-titular-fin));
   --degradado-texto-oscuro: linear-gradient(90deg, var(--naranja-claro), var(--naranja-base));
-  --degradado-azul-halo: linear-gradient(180deg, color-mix(in srgb, var(--azul-1) 50%, transparent), color-mix(in srgb, var(--azul-2) 50%, transparent));
-  --degradado-azul-brillo: linear-gradient(180deg, color-mix(in srgb, var(--azul-1) 25%, transparent), color-mix(in srgb, var(--azul-2) 25%, transparent));
+  --degradado-azul-halo: linear-gradient(180deg, color-mix(in srgb, var(--azul-1) 50%, transparent) 0%, color-mix(in srgb, var(--azul-intermedio-1) 50%, transparent) 30%, color-mix(in srgb, var(--azul-intermedio-2) 50%, transparent) 60%, color-mix(in srgb, var(--azul-2) 50%, transparent) 100%);
+  --degradado-azul-brillo: linear-gradient(180deg, color-mix(in srgb, var(--azul-1) 25%, transparent) 0%, color-mix(in srgb, var(--azul-intermedio-1) 25%, transparent) 30%, color-mix(in srgb, var(--azul-intermedio-2) 25%, transparent) 60%, color-mix(in srgb, var(--azul-2) 25%, transparent) 100%);
   --blanco-70: color-mix(in srgb, var(--blanco) 70%, transparent);
   --blanco-12: color-mix(in srgb, var(--blanco) 12%, transparent);
 }
@@ -336,7 +339,7 @@ html body :is(.gp2 .btn.buy, .gp2 .btn.white, .pdp-cta, .pdp-sticky-bar-cta, .gp
 }
 html body .gp2 .btn.line, html body .gp2 .btn.line:hover { background: transparent; color: var(--noche); box-shadow: var(--noche) 0px 0px 0px 1.5px inset; }
 html body .gp-promo-band { background: var(--noche); color: var(--blanco) !important; }
-html body .gp-promo-band__name, html body .gp2 .promo i { background-image: var(--degradado-texto-oscuro); background-clip: text; color: transparent; }
+html body .gp-promo-band .gp-promo-band__name, html body .gp2 .promo i { background-image: var(--degradado-texto-oscuro); background-clip: text; color: transparent !important; }
 html body .gp2 .ticker { color: var(--noche); }
 html body .gp2 .track span::after { background-image: none; color: var(--naranja-base); }
 html body .gp2 .goal-tag { background: var(--blanco); color: var(--noche); }
@@ -345,14 +348,15 @@ html body .gp2 .chips button.on { background: var(--noche); border-color: var(--
 html body .gp2 :is(.manifest, .scene) { background: var(--noche); }
 html body .gp2 .manifest { background: var(--degradado-azul-brillo), var(--noche); }
 html body .gp2 .scene-jar .glow { background: var(--degradado-azul-brillo); }
+html body .gp2 .scene { background: var(--degradado-azul-brillo), var(--noche); }
 html body .gp2 :is(.stat, .pt) { background: var(--noche); border-color: var(--blanco-12); }
 html body .gp2 :is(.dark, .scene, .manifest, .sci-side, .rvw.ink) .grad { background-image: var(--degradado-texto-oscuro); }
 html body .gp2 :is(.dark, .scene, .manifest) :is(.head > p, .fine, .stat p, .pt span, .prose) { color: var(--blanco-70); }
 html body .gp2 .story { --fbg: var(--marino); --soft: var(--texto-hielo); background: var(--marino); }
 html body .gp2 .story .tabs button.on { background: var(--blanco); color: var(--noche); }
 html body .gp2 .compare-wrap { background: linear-gradient(135deg, var(--hielo), var(--blanco)); }
-html body .gp2 .cmp::before { background: linear-gradient(var(--noche), var(--noche)) padding-box, var(--degradado-texto-oscuro) border-box; }
-html body .gp2 :is(.best .cmp-n, .sci-big b, .rvw.ink blockquote b) { background-image: var(--degradado-texto-oscuro); }
+html body .gp2 .cmp::before { background: linear-gradient(var(--noche), var(--noche)) padding-box, radial-gradient(ellipse at 100% 0%, var(--naranja-claro), transparent 45%) border-box, radial-gradient(ellipse at 0% 100%, var(--naranja-claro), transparent 45%) border-box, radial-gradient(ellipse at 100% 100%, var(--naranja-intenso), transparent 50%) border-box, linear-gradient(var(--naranja-base), var(--naranja-base)) border-box; }
+html body .gp2 :is(.best .cmp-n, .sci-big b, .stat > b, .stat .grad, .rvw.ink blockquote b) { background-image: var(--degradado-boton); }
 html body .gp2 .best :is(.cmp-name, .cmp-steps) { color: var(--blanco-70); }
 html body .gp2 .cmp-row .ok::before { background-color: var(--naranja-base); }
 html body .gp2 :is(.sci-side, .rvw.big, .rvw.ink) { background: var(--noche); color: var(--blanco); }
